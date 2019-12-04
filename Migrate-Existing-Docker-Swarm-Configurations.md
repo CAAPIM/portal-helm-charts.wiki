@@ -27,7 +27,7 @@ databaseUsername: <Docker Swarm db username>
 databasePassword: <Docker Swarm db password>`
 4. Import the certificates from your Docker Swarm environment to /files.
 5. In values.yaml, configure the certificate passwords under secrets:
-`secrets:  
+        `secrets:  
             apimSslKeyPass: <password for apim-ssl.p12>  
             datalakeKeyPass: <password for apim-datalake.p12>  
             dispatcherSslKeyPass: <password for dispatcher-ssl.p12>  
