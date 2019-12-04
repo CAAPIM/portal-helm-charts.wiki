@@ -1,5 +1,5 @@
 * [Home](https://github.com/CAAPIM/portal-helm-charts/wiki)
-* [Helm Chart Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Helm-Chart-Deployment-Prerequisites)
+* [Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Helm-Chart-Deployment-Prerequisites)
 * [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
 * [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
 * [Deployment](https://github.com/CAAPIM/portal-helm-charts/wiki/Install-Portal-on-Kubernetes)
