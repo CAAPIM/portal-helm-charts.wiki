@@ -10,7 +10,7 @@ The values.yaml file contains the default values for the Portal Helm chart. Thes
 | Key | Description | Default |
 | --- | ------- | ----------- |
 | `kubeNamespace` | Unique value for your own cluster |  |
-| `ingress` | Enable usage of Ingress on GKE | `false` |
+| `ingress` | Enable usage of Ingress on GKE. See Deployment on GKE. | `false` |
 | `analytics.replicaCount` | Number of analytics deployment | `1` |
 | `analytics.dnsPolicy` | Analytics pod's DNS policy | `ClusterFirst` |
 | `analytics.image.pullPolicy` | Analytics image pull policy | `Always` |
@@ -27,14 +27,14 @@ The values.yaml file contains the default values for the Portal Helm chart. Thes
 | `dispatcher.dnsPolicy` | Dispatcher pod's DNS policy | `ClusterFirst` |
 | `dispatcher.image.pullPolicy` | Dispatcher image pull policy | `Always` |
 | `portalData.replicaCount` | Number of portal data deployment | `1` |
-| `portalData.dnsPolicy` | Portal data pod's DNS policy | `ClusterFirst` |
-| `portalData.image.pullPolicy` | Portal data image pull policy | `Always` |
-| `portalEnterprise.replicaCount` | Number of portal enterprise deployment | `1` |
-| `portalEnterprise.dnsPolicy` | Portal enterprise pod's DNS policy | `ClusterFirst` |
-| `portalEnterprise.image.pullPolicy` | Portal enterprise image pull policy | `Always` |
-| `portaldb.replicaCount` | Number of portal database deployment | `1` |
-| `portaldb.dnsPolicy` | Portal database pod's DNS policy | `ClusterFirst` |
-| `portaldb.image.pullPolicy` | Portal database image pull policy | `Always` |
+| `portalData.dnsPolicy` | Portal-data pod's DNS policy | `ClusterFirst` |
+| `portalData.image.pullPolicy` | Portal-data image pull policy | `Always` |
+| `portalEnterprise.replicaCount` | Number of portal-enterprise deployment | `1` |
+| `portalEnterprise.dnsPolicy` | Portal-enterprise pod's DNS policy | `ClusterFirst` |
+| `portalEnterprise.image.pullPolicy` | Portal-enterprise image pull policy | `Always` |
+| `portaldb.replicaCount` | Number of portal-database deployment | `1` |
+| `portaldb.dnsPolicy` | Portal-database pod's DNS policy | `ClusterFirst` |
+| `portaldb.image.pullPolicy` | Portal-database image pull policy | `Always` |
 | `pssg.replicaCount` | Number of PSSG deployment | `1` |
 | `pssg.dnsPolicy` | PSSG pod's DNS policy | `ClusterFirst` |
 | `pssg.image.pullPolicy` | PSSG image pull policy | `Always` |
@@ -52,7 +52,7 @@ The values.yaml file contains the default values for the Portal Helm chart. Thes
 | `smtp.replicaCount` | Number of SMTP deployment | `1` |
 | `smtp.dnsPolicy` | SMTP pod's DNS policy | `ClusterFirst` |
 | `smtp.image.pullPolicy` | SMTP image pull policy | `Always` |
-| `solr.replicaCount` | Number of solr deployment | `1` |
+| `solr.replicaCount` | Number of Solr deployment | `1` |
 | `solr.dnsPolicy` | Solr pod's DNS policy | `ClusterFirst` |
 | `solr.image.pullPolicy` | Solr image pull policy | `Always` |
 | `tenantProvisioner.replicaCount` | Number of tenant provisioner deployment | `1` |
@@ -76,7 +76,6 @@ The values.yaml file contains the default values for the Portal Helm chart. Thes
 | `ingestion.replicaCount` | Number of Ingestion deployment | `1` |
 | `ingestion.dnsPolicy` | Ingestion pod's DNS policy | `ClusterFirst` |
 | `ingestion.image.pullPolicy` | Ingestion image pull policy | `Always` |
-| `ingestion.config.partitionCount` | Kafka broker partitionCount | `1` |
 | `broker.replicaCount` | Number of Broker deployment | `1` |
 | `broker.dnsPolicy` | Broker pod's DNS policy | `ClusterFirst` |
 | `broker.image.pullPolicy` | Broker image pull policy | `Always` |
@@ -86,60 +85,59 @@ The values.yaml file contains the default values for the Portal Helm chart. Thes
 | `historical.replicaCount` | Number of Historical deployment | `1` |
 | `historical.dnsPolicy` | Historical pod's DNS policy | `ClusterFirst` |
 | `historical.image.pullPolicy` | Historical image pull policy | `Always` |
-| `image.portalRepository` | docker registry to pull image from | `apim-portal.packages.ca.com/apim-portal/` |
-| `image.pullSecrets` | secret used to pull from docker registry, leave empty to use default in service account | `bintray` |
-| `image.postgres` | postgres image | `postgres:latest` |
-| `image.mysql` | mysql image | `mysqldb:latest` |
-| `image.smtp` | smtp image | `smtp:latest` |
+| `image.portalRepository` | Docker registry to pull image from | `apim-portal.packages.ca.com/apim-portal/` |
+| `image.pullSecrets` | Secret used to pull from docker registry. Leave empty to use default in service account. | `bintray` |
+| `image.postgres` | PostgreSQL image | `postgres:latest` |
+| `image.mysql` | MySQL image | `mysqldb:latest` |
+| `image.smtp` | SMTP image | `smtp:latest` |
 | `image.rabbitmq` | rabbitmq image | `message-broker:latest` |
 | `image.dispatcher` | dispatcher image | `dispatcher:latest` |
-| `image.pssg` | pssg image | `pssg:latest` |
-| `image.apim` | apim ingress image | `ingress:latest` |
-| `image.enterprise` | portal enterprise image | `portal-enterprise:latest` |
-| `image.data` | portal data image | `portal-data:latest` |
+| `image.pssg` | PSSG image | `pssg:latest` |
+| `image.apim` | APIM ingress image | `ingress:latest` |
+| `image.enterprise` | portal-enterprise image | `portal-enterprise:latest` |
+| `image.data` | portal-data image | `portal-data:latest` |
 | `image.tps` | tenant provisioner image | `tenant-provisioning-service:latest` |
-| `image.solr` | solr image | `solr:latest` |
-| `image.analytics` | analytics image | `analytics-server:latest` |
-| `image.authenticator` | authenticator image | `authenticator:latest` |
-| `image.asyncServer` | async server image | `async-server:latest` |
+| `image.solr` | Solr image | `solr:latest` |
+| `image.analytics` | Analytics image | `analytics-server:latest` |
+| `image.authenticator` | Authenticator image | `authenticator:latest` |
+| `image.asyncServer` | Async server image | `async-server:latest` |
 | `image.dbUpgrade` | db upgrade image | `db-upgrade-portal:latest` |
-| `image.rbacUpgrade` | analytics image | `db-upgrade-rbac:latest` |
-| `image.upgradeVerify` | upgrade verification image | `broadcomapim/upgrade-verify:1.0` |
-| `user.kubeNamespace` | Kubernetes namespace for your own unique cluster | `ca_apim` |
-| `user.legacyHostnames` | This is for MIGRATION ONLY, if enabled this will set your routes to use a tenant_id of `apim`, else it will use the kubeNamespace. | `false` |
-| `user.legacyDatabaseNames` | This is for MIGRATION ONLY, if enabled this will set your portal containers to use the legacy databases (portal, apim_otk_db, etc), else it will use the kubeNamespace_<\database name> (portal, apim_otk_db, etc). | `false` |
-| `user.Domain` | the url domain | `example.com` |
-| `user.externalTenant` | the external tenant ID (this creates an ingress rule) |  |
-| `user.analyticsEnabled` | set to true if using out-of-the-box analytics functionality, otherwise false | `true` |
+| `image.rbacUpgrade` | Analytics image, per Portal version | `db-upgrade-rbac:latest` |
+| `image.upgradeVerify` | Upgrade verification image | `broadcomapim/upgrade-verify:1.0` |
+| `user.kubeNamespace` | Kubernetes namespace | `ca_apim` |
+| `user.legacyHostnames` | Your existing Docker Swarm host name (if applicable) | `false` |
+| `user.legacyDatabaseNames` | Your existing Docker Swarm database name (if applicable) | `false` |
+| `user.Domain` | The URL domain | `example.com` |
+| `user.externalTenant` | The external tenant ID (this creates an ingress rule) |  |
+| `user.analyticsEnabled` | Set to true for enabling analytics | `true` |
 | `user.ssoDebug` |  | `false` |
-| `user.enrollNotificationEmail` | email to send for enrolment | `noreply@mail.example.com` |
-| `user.setupDemoDatabase` | true to use provided database, false to edit subsequent database values to external database | `true` |
-| `user.databaseHost` | database instance hostname | `portaldb` |
-| `user.databasePort` | database instance connection port | auto-generated in `_helpers.tpl` |
-| `user.databaseType` | "mysql" or "postgresql" | `mysql` |
-| `user.databaseUsername` | database user | `admin` |
-| `user.databasePassword` | database password | `7layer` |
-| `user.setupInternalSMTP` | true to use provided smtp container, changing to false require subsequent smtp credentials (smtpHost & smtpPassword) to external smtp | `true` |
-| `user.smtpHost` | smtp host | `smtp` |
-| `user.smtpPassword` | smtp password | `supersecret` |
-| `user.smtpPort` | smtp port | `25` |
-| `user.smtpRequireSSL` | set to true if smtp require ssl, otherwise false | `true` |
-| `user.smtpUsername` | smtp user | `superuser` |
+| `user.enrollNotificationEmail` | Email to send for enrolment | `noreply@mail.example.com` |
+| `user.setupDemoDatabase` | True to use provided PostgreSQL container database, false to edit subsequent database values to external database | `true` |
+| `user.databaseHost` |  | `portaldb` |
+| `user.databaseType` | mysql | `mysql` |
+| `user.databaseUsername` | Database user | `admin` |
+| `user.databasePassword` | Database password | `7layer` |
+| `user.setupInternalSMTP` | True to use provided SMTP container, false to use external SMTP (requires subsequent SMTP credentials (smtpHost & smtpPassword) to external smtp | `true` |
+| `user.smtpHost` | SMTP host | `smtp` |
+| `user.smtpPassword` | SMTP password | `supersecret` |
+| `user.smtpPort` | SMTP port | `25` |
+| `user.smtpRequireSSL` | True if SMTP require SSL, otherwise false | `true` |
+| `user.smtpUsername` | SMTP user | `superuser` |
 | `user.hostnameWhitelist` |  |  |
-| `user.defaultTenantId` | Do not change this unless you know what you are doing. You should always enroll an external tenant. | `apim` |
-| `telemetry.telemetry_pla_enabled` | Set to true to turn on telemetry service, otherwise set to false by default. | `false` |
-| `telemetry.telemetry_usage_type` | The telemetry service behaviour. If left empty, it will be set to PRODUCTION by default. | `NONPRODUCTION` |
+| `user.defaultTenantId` | **Important!** Do not change the default tenant ID unless you have been using a different tenant ID in your previous install/deployment. See [Configure Your DNS Server](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-your-dns-server.html) for tenant ID character limitations.  | `apim` |
+| `telemetry.telemetry_pla_enabled` | For PLA customers: Set to true to turn on telemetry service as per your agreement, otherwise false. **Tip:** For more information on telemetry, see [Licensing and Telemetry](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/introduction-ca-api-developer-portal/licensing-and-telemetry.html) and [Configure Telemetry](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/install-and-configure-api-portal/configure-telemetry.html). | `false` |
+| `telemetry.telemetry_usage_type` | The telemetry service behaviour. If left empty, it will be set to "PRODUCTION" by default. | `NONPRODUCTION` |
 | `telemetry.telemetry_domain_name` | Domain name of telemetry service. If left empty, it will be set to "unspecified" by default. |  |
 | `telemetry.telemetry_site_id` | Site ID of telemetry service. If left empty, it will be set to "unspecified" by default. |  |
 | `telemetry.telemetry_chargeback_id` | Chargeback ID of telemetry service. If left empty, it will be set to "unspecified" by default. |  |
 | `telemetry.telemetry_proxy_url` | Required if customer is using a proxy to channel communications from installation to segment. |  |
 | `telemetry.telemetry_proxy_username` | The proxy username. Required if the customer is using a secured proxy. |  |
 | `telemetry.telemetry_proxy_password` | The proxy password. Required if the customer is using a secured proxy. |  |
-| `secrets.apimSslKeyPass` | APIM ssl key password. This should be changed if you are using your own key. | `certpass` |
+| `secrets.apimSslKeyPass` | APIM SSL key password. This should be changed if you are using your own key. | `certpass` |
 | `secrets.datalakeKeyPass` | Datalake key password. This should be changed if you are using your own key. | `certpass` |
-| `secrets.dispatcherSslKeyPass` | Dispatcher ssl key password. This should be changed if you are using your own key. | `certpass` |
+| `secrets.dispatcherSslKeyPass` | Dispatcher SSL key password. This should be changed if you are using your own key. | `certpass` |
 | `secrets.dssgKeyPass` | DSSG key password. This should be changed if you are using your own key. | `certpass` |
-| `secrets.pssgSslKeyPass` | PSSG ssl key password. This should be changed if you are using your own key. | `certpass` |
+| `secrets.pssgSslKeyPass` | PSSG SSL key password. This should be changed if you are using your own key. | `certpass` |
 | `secrets.tpsKeyPass` | TPS key password. This should be changed if you are using your own key. | `certpass` |
 | `persistence.storage.name` | Persistence storage name | `standard` |
 | `persistence.storage.historical` | Persistence storage volume for Historical | `100Gi` |
@@ -147,4 +145,20 @@ The values.yaml file contains the default values for the Portal Helm chart. Thes
 | `persistence.storage.kafka` | Persistence storage volume for Kafka | `50Gi` |
 | `persistence.storage.zookeeper` | Persistence storage volume for Zookeeper | `2Gi` |
 
-
+## Pulling the Latest Portal Images
+By default, values.yaml is configured to pull the latest Portal images. Should you like to perform manual pull, use an override.yaml file.
+To pull images from the latest release versions:
+1. Create a override.yaml file with release tags, portal image repository, and pull secret. The value set in override.yaml would take precedence over values.yaml.Example of override.yaml content
+`  ```
+     image:
+       portalRepository: apim-portal.packages.ca.com/apim-portal/
+       pullSecrets: bintray
+       smtp: smtp:4.4.0
+       rabbitmq: message-broker:4.4.0
+       dispatcher: dispatcher:4.4.0
+       pssg: pssg:4.4.0
+       apim: ingress:4.4.0
+       enterprise: portal-enterprise:4.4.0
+     ````
+2. Run Helm override:
+`helm install -f override.yaml .`
