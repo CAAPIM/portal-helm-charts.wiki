@@ -27,6 +27,7 @@ To run the script with parameters, the following options are supported:
 * -p: Certificate password
 
 The file extensions are as follows:
+
 | File extension | Description |
 | --- | --- |
 | .crt | PEM-format SSL certificate |
@@ -34,6 +35,7 @@ The file extensions are as follows:
 | .p12 | PKCS12 encrypted certificate and private key bundle |
 
 The following table indicates the file format of the certificates ingested by API Portal containers:
+
 | Filename | Format | Container(s) | Public | Description |
 | --- | --- | --- | --- | --- |
 | analytics.crt | PEM | analytics-server | | server-side certificate |
