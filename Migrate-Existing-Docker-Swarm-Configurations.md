@@ -34,4 +34,4 @@ databasePassword: <Docker Swarm db password>`
             dssgKeyPass: <password for apim-dssg.p12>  
             pssgSslKeyPass: <password for pssg-ssl.p12>  
             tpsKeyPass: <password for tps.key>`
-6. Migrate data from your existing internal or external Jarvis configurations to Druid datastore to use the new Analytics functionality. See [Migrate Jarvis Data](Migrate Jarvis Data) for more information.
+6. Migrate data from your existing internal or external Jarvis configurations to Druid datastore to use the new Analytics functionality. See Migrate Jarvis Data[Migrate Jarvis Data](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/post-installation-tasks/migrate-jarvis-data.html) for more information.
