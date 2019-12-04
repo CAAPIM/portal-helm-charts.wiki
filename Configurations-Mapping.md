@@ -2,7 +2,5 @@ Follow this mapping to translate your Docker Swarm parameters into values.yaml.
 
 | Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
 | --- | ------- | ---- | ---------- |
-| SSG_LICENSE | N/A | YES | The SSG_LICENSE should be provided in /files directory as License.gz.
-If you have a LICENSE.xml file, gzip the file:
-gzip <path to LICENSE.xml> > <path>/files/License.gz
+| SSG_LICENSE | N/A | YES | The SSG_LICENSE should be provided in /files directory as License.gz. If you have a LICENSE.xml file, gzip the file: gzip <path to LICENSE.xml> > <path>/files/License.gz
 TENANT_ID TSSG_TENANT_ID APIM_GATEWAY_TENANTID PAPI_INGRESS_TENANT | user.defaultTenantId | YES | |
