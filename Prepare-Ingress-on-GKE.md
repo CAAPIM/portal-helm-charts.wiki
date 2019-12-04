@@ -42,7 +42,9 @@ route:  enabled: false
 ~~~~
 2. Add an additional annotation in the `k8s-helm-portal/templates/dispatcher-service.yml`.
 ~~~~
-annotations:    service.alpha.kubernetes.io/app-protocols: '{"{{ .Values.dispatcher.service.portName }}":"HTTPS"}'
+annotations:
+			    service.alpha.kubernetes.io/app-protocols: '{"{{ .Values.dispatcher.service.portName }}":"HTTPS"}'~~~~
+
 Configure the k8s-helm-portal/templates/dispatcher-deployment.yml change the readiness & liveliness probe from executing a healthcheck inside the container to an httpGet & expose container port
 readinessProbe:  httpGet:    path: /nginx_status    port: 8443    scheme: HTTPS  initialDelaySeconds: 60  timeoutSeconds: 5  periodSeconds: 15  successThreshold: 1livenessProbe:  httpGet:    path: /nginx_status    port: 8443    scheme: HTTPS  initialDelaySeconds: 300  timeoutSeconds: 5  periodSeconds: 15  successThreshold: 1ports:  - name: dispatcher    containerPort: 8443
 ~~~~
