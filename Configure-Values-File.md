@@ -9,5 +9,7 @@ The values.yaml file contains the default values for the Portal Helm chart. Thes
 
 	| Syntax | Description |
 | ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text |
+| Key | Description | Default
+| kubeNamespace | Unique value for your own cluster |
+| ingress | 	Enable usage of Ingress on GKE
+See Deployment on GKE. | false
