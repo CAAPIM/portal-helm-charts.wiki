@@ -71,7 +71,7 @@ readinessProbe:  httpGet:    path: /nginx_status    port: 8443    scheme: HTTPS 
 			```
 	
 
-### 2. Default GCE controller
+
 	1. Enable GKE Ingress and turn off openshift routes in k8s-helm-portal/values.yml
 		```
 		# GKE Ingress
