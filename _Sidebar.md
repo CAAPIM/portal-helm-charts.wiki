@@ -5,3 +5,4 @@
 * [Deployment](https://github.com/CAAPIM/portal-helm-charts/wiki/Install-Portal-on-Kubernetes)
 * [Appendix A: GKE Ingress Controller](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix-A:-GKE-Ingress-Controller)
 * [Appendix B: values.yaml parameters](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix-B:-values.yaml-parameters)
+* [Appendix C: Migration from Docker Swarm](https://github.com/CAAPIM/portal-helm-charts/wiki/Migrate-Existing-Docker-Swarm-Configurations)
