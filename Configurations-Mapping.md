@@ -44,7 +44,57 @@ TAG_DB_UPGRADE_RBAC | image.rbacUpgrade | YES | The values inside the Portal Hel
 | --- | ------- | ---- | ---------- |
 **HOSTS / ROUTES** |
 | CONFIG_DSSG_DATALAKE_HOST | {{ user.kubeNamespace }}-analytics.{{ user.domain }} | YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -analytics|
+| CONFIG_PSSG_ENROLL_HOST| {{ user.kubeNamespace }}-enroll.{{ user.domain }} | YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -enroll|
+| CONFIG_PSSG_SSO_HOST | {{ user.kubeNamespace }}-sso.{{ user.domain }}	| YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -sso|
+| CONFIG_PSSG_SYNC_HOST | {{ user.kubeNamespace }}-sync.{{ user.domain }} | YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -sync|
+| CONFIG_APIM_HOST APIM_GATEWAY_HOSTNAME SSG_CLUSTER_HOST TSSG_PUBLIC_HOST | {{ user.kubeNamespace }}-ssg.{{ user.domain }} | YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -ssg|
+| CONFIG_BROKER_HOST | {{ user.kubeNamespace }}-broker.{{ user.domain }} | YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -broker|
 
+| Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
+| --- | ------- | ---- | ---------- |
+**CERTS / PASS / KEYS / P12** |
+| APIM_SOLR_SSL_CERT | N/A | YES | The APIM_SOLR_SSL_CERT should be provided in /files directory as apim-solr.crt|
+| APIM_TPS_SSL_CERT | N/A | YES | The APIM_TPS_SSL_CERT should be provided in /files directory as apim-solr.crt|
+| DATALAKE_SSL_KEY | N/A | YES | The DATALAKE_SSL_KEY should be provided in /files directory as apim-datalake.p12|
+| DATALAKE_SSL_KEY_PASS | secrets.datalakeKeyPass | YES | |
+| DSSG_SSL_KEY | N/A | YES | The DSSG_SSL_KEY should be provided in /files directory as apim-dssg.p12|
+| DSSG_SSL_KEY_PASS | secrets.dssgKeyPass | YES | |
+| PSSG_SSL_KEY GATEWAY_PK | N/A | YES | The PSSG_SSL_KEY should be provided in /files directory as pssg-ssl.p12|
+| PSSG_SSL_KEY_PASS GATEWAY_PK_PASS | secrets.pssgSslKeyPass | YES | | 
+| APIM_SSL_KEY SSG_SSL_KEY | N/A | YES | The APIM_SSL_KEY/SSG_SSL_KEY should be provided in /files directory as apim-ssl.p12|
+| SSG_SSL_KEY_PASS | secrets.apimSslKeyPass | YES | |
+| AS_SSL_CERT | N/A | YES | The AS_SSL_CERT should be provided in /files directory as analytics.crt|
+| AS_SSL_KEY | N/A | YES | The AS_SSL_KEY should be provided in /files directory as analytics.key|
+| AS_SSL_KEY_PASS | secrets.analyticsKeyPass | YES | | 
+| HTTPD_SSL_KEY | N/A | YES | The HTTPD_SSL_KEY should be provided in /files directory as dispatcher-ssl.p12|
+| HTTPD_SSL_KEY_PASS | secrets.dispatcherSslKeyPass | YES | | 
+| TPS_SSL_CERT | N/A | YES | The TPS_SSL_CERT should be provided in /files directory as tps.crt|
+| TPS_SSL_KEY | N/A | YES | The TPS_SSL_KEY should be provided in /files directory as tps.key|
+| TPS_SSL_KEY_PASS | secrets.tpsKeyPass	| YES | |
+| POSTFIX_CERT CONFIG_MAIL_SMTP_CERT | N/A | YES | The POSTFIX_CERT/CONFIG_MAIL_SMTP_CERT should be provided in /files directory as smtp-internal.crt|
+| POSTFIX_KEY | N/A | YES | The POSTFIX_KEY should be provided in /files directory as smtp-internal.key|
+| POSTFIX_PEM | N/A | YES | The POSTFIX_PEM should be provided in /files directory as smtp-internal.pem|
+
+
+
+
+ 	
+		
+	
+
+
+	
+	
+
+		
+	
+
+	
+	
+	
+
+  	
+	
 		  	
  	  	
    	
