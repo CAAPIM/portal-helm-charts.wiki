@@ -149,16 +149,17 @@ The values.yaml file contains the default values for the Portal Helm chart. Thes
 By default, values.yaml is configured to pull the latest Portal images. Should you like to perform manual pull, use an override.yaml file.
 To pull images from the latest release versions:
 1. Create a override.yaml file with release tags, portal image repository, and pull secret. The value set in override.yaml would take precedence over values.yaml.Example of override.yaml content
-`  ```
+  ```
      image:
        portalRepository: apim-portal.packages.ca.com/apim-portal/
        pullSecrets: bintray
-       smtp: smtp:4.4.0
-       rabbitmq: message-broker:4.4.0
-       dispatcher: dispatcher:4.4.0
-       pssg: pssg:4.4.0
-       apim: ingress:4.4.0
-       enterprise: portal-enterprise:4.4.0
-     ````
+       smtp: smtp:4.4
+       rabbitmq: message-broker:4.4
+       dispatcher: dispatcher:4.4
+       pssg: pssg:4.4
+       apim: ingress:4.4
+       enterprise: portal-enterprise:4.4
+  ```
 2. Run Helm override:
-`helm install -f override.yaml .`
+
+   ```helm install -f override.yaml .```
