@@ -77,7 +77,7 @@ TAG_DB_UPGRADE_RBAC | image.rbacUpgrade | YES | The values inside the Portal Hel
 
 | Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
 | --- | ------- | ---- | ---------- |
-**DATABASE/OTK** |
+**DATABASE /OTK** |
 | DATABASE_TYPE | user.databaseType | YES |
 | DATABASE_HOST RBAC_DATABASE_HOST SEARCH_DATABASE_HOST ENTERPRISE_DATABASE_HOST | user.databaseHost | YES|
 | DATABASE_NAME SEARCH_DATABASE_NAME ENTERPRISE_DATABASE_NAME | {{ user.kubeNamespace }}_portal | YES | The parameter entered for user.kubeNamespace will be appended with _portal|
@@ -90,7 +90,7 @@ TAG_DB_UPGRADE_RBAC | image.rbacUpgrade | YES | The values inside the Portal Hel
 
 | Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
 | --- | ------- | ---- | ---------- |
-**ANALYTICS/SSO** |		
+**ANALYTICS /SSO** |		
 | ANALYTICS_ENABLED | user.analyticsEnabled | YES |
 | CASSO_DEBUG_ENABLED | user.ssoDebug | YES |
 		  	
@@ -113,7 +113,17 @@ TAG_DB_UPGRADE_RBAC | image.rbacUpgrade | YES | The values inside the Portal Hel
 | COOKIE | rabbitmq.config.cookie | YES |
 | RABBITMQ_ERLANG_COOKIE | rabbitmq.config.rmq_erlang_cookie | YES |
   	  	  	  	  	
-  	
+| Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
+| --- | ------- | ---- | ---------- |
+**MAIL CONFIG /SMTP /POSTFIX** |  
+| CONFIG_MAIL_SMTP_HOST POSTFIX_CONFIG_HOSTNAME | user.smtpHost | YES |
+| CONFIG_MAIL_SMTP_PORT | user.smtpPort | YES |
+| CONFIG_MAIL_SMTP_PASSWORD POSTFIX_USER_PASSWORD | user.smtpPassword | YES |
+| CONFIG_MAIL_SMTP_USERNAME POSTFIX_USER | user.smtpUsername | YES |
+| CONFIG_MAIL_SMTP_REQUIRE_SSL | user.smtpRequireSSL | YES |
+| CONFIG_ENROLL_NOTIFICATION_EMAIL | user.enrollNotificationEmail | YES |
+| HOSTNAME_WHITELIST | user.hostnameWhitelist | YES |   	  	  	  	
+  	  	  		
   	
 	
 		
