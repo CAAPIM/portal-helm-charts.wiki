@@ -75,7 +75,51 @@ TAG_DB_UPGRADE_RBAC | image.rbacUpgrade | YES | The values inside the Portal Hel
 | POSTFIX_KEY | N/A | YES | The POSTFIX_KEY should be provided in /files directory as smtp-internal.key|
 | POSTFIX_PEM | N/A | YES | The POSTFIX_PEM should be provided in /files directory as smtp-internal.pem|
 
+| Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
+| --- | ------- | ---- | ---------- |
+**DATABASE/OTK** |
+| DATABASE_TYPE | user.databaseType | YES |
+| DATABASE_HOST RBAC_DATABASE_HOST SEARCH_DATABASE_HOST ENTERPRISE_DATABASE_HOST | user.databaseHost | YES|
+| DATABASE_NAME SEARCH_DATABASE_NAME ENTERPRISE_DATABASE_NAME | {{ user.kubeNamespace }}_portal | YES | The parameter entered for user.kubeNamespace will be appended with _portal|
+| DATABASE_USERNAME RBAC_DATABASE_USERNAME SEARCH_DATABASE_USERNAME ENTERPRISE_DATABASE_USERNAME POSTGRES_USER | user.databaseUsername | YES |
+| DATABASE_PASSWORD RBAC_DATABASE_PASSWORD SEARCH_DATABASE_PASSWORD ENTERPRISE_DATABASE_PASSWORD POSTGRES_PASSWORD POSTGRES_REPLICATION_PASSWORD | user.databasePassword | YES |
+| DATABASE_PORT RBAC_DATABASE_PORT SEARCH_DATABASE_PORT ENTERPRISE_DATABASE_PORT | N/A | NO | Database Port will be automatically set based on the database used (mysql or postgresql)|
+| OTK_DATABASE_NAME | {{ user.kubeNamespace }}_otk_db | YES | The parameter entered for user.kubeNamespace will be appended with _otk_db|
+| RBAC_DATABASE_NAME | {{ user.kubeNamespace }}_rbac | YES | The parameter entered for user.kubeNamespace will be appended with _rbac|
+| DATABASE_NAME (for tenant provisioning) | {{ user.kubeNamespace }}_tenant_provisioning | YES | The parameter entered for user.kubeNamespace will be appended with _tenant_provisioning|
 
+| Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
+| --- | ------- | ---- | ---------- |
+**ANALYTICS/SSO** |		
+| ANALYTICS_ENABLED | user.analyticsEnabled | YES |
+| CASSO_DEBUG_ENABLED | user.ssoDebug | YES |
+		  	
+| Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
+| --- | ------- | ---- | ---------- |
+**MINIO** |  	
+| MINIO_URL | minio.config.minioUrl | YES | 
+| MINIO_ACCESS_KEY | minio.config.minioAccessKey | YES |
+| MINIO_SECRET_KEY | minio.config.minioSecretKey | YES |
+
+| Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
+| --- | ------- | ---- | ---------- |
+**RABITMQ VALUES** |
+| RABBITMQ_USER | rabbitmq.config.username | YES |
+| RABBITMQ_PASSWORD | rabbitmq.config.password | YES |
+| RABBITMQ_PORT | rabbitmq.config.port | YES |
+| RABBITMQ_HOST | rabbitmq.config.host | YES |
+| RABBITMQ_DEFAULT_USER | rabbitmq.config.rmq_default_user | YES | 
+| RABBITMQ_DEFAULT_PASS | rabbitmq.config.rmq_default_password | YES |
+| COOKIE | rabbitmq.config.cookie | YES |
+| RABBITMQ_ERLANG_COOKIE | rabbitmq.config.rmq_erlang_cookie | YES |
+  	  	  	  	  	
+  	
+  	
+	
+		
+  	  	
+  	
+  	  	
 
 
  	
