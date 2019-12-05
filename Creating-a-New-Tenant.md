@@ -64,13 +64,11 @@ Add the route to tenant in your /etc/hosts
    ```
 
 ## OKD
-Create an OpenShift route object to the *dispatcher* service for the new tenant hostname ```https://<TENANT_ID>.<PORTAL_DOMAIN>```
+Create an [OpenShift route object](https://docs.openshift.com/enterprise/3.0/architecture/core_concepts/routes.html) to the *dispatcher* service for the new tenant hostname ```https://<TENANT_ID>.<PORTAL_DOMAIN>```
 
 # Step 3: Verify creation of new tenant
 
-Login to the newly created tenant as the *admin* user
- 
-   In our example its "tenant1.example.com" and the login info will be the same as for admin
+Log in to Portal using the newly created tenant. Default username is **admin** and password is **7layer**.
    
 # Step 4: Enroll an API Gateway
 
