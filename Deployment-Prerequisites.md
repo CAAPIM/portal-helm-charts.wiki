@@ -3,7 +3,7 @@ This section lists the prerequisites for installing API Portal in an existing Ku
 Prior to deploying the Helm chart, ensure you fulfill the following [client](#client-requirements), [platform](#platform-requirements), [network](#network-requirements), and [migration requirements](#migration-requirements).
 
 ## Client Requirements
-* Clone this repository.
+* Clone or fork this repository.
 * Have [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/) installed.
 * Have [Helm client](https://helm.sh/docs/install/) installed.
 * Update `templates/docker-secret.yaml` with login credentials to apim-portal.packages.ca.com. See [Update docker-secrets.yaml](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Update-docker-secret.yaml).
