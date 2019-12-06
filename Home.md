@@ -1,2 +1,30 @@
 Welcome to the API Portal Helm Charts wiki!
-Use the navigation to install API Portal in your Kubernetes environment.
+
+API Portal supports a Bring Your Own Kubernetes (BYOK) deployment with a preconfigured Portal Helm chart.
+
+## Deployment Topology
+
+![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/dita/ca-enterprise-software/layer7-api-management/api-developer-portal/apip44/topics/kube.png)
+
+The following are components involved in the deployment:
+* Portal Helm chart templates, which gather the latest Portal image and services.
+* The `values.yaml` configuration file, which allows configuration of host names and other parameters. This file is comparable to `portal.conf` in a Docker Swarm deployment.
+* Helm client and helm server (tiller), which deploys the chart onto a Kubernetes cluster.
+* External supporting services such as external database and mail server.
+
+## Supported Form Factors
+These Kubernetes form factors have been tested and are officially supported:
+* Google Kubernetes Engine (GKE)
+* OpenShift Enterprise/OpenShift Container Platform 3.11 or higher
+
+## Installation Workflow
+The following is a recommended workflow for installing API Portal in a Kubernetes cluster:
+
+![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/dita/ca-enterprise-software/layer7-api-management/api-developer-portal/apip44/topics/helmworkflow.png)
+* [Helm Chart Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Helm-Chart-Deployment-Prerequisites)
+* [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
+* [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
+* [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment)
+* [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
+
+Start here: [Helm Chart Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Helm-Chart-Deployment-Prerequisites)
