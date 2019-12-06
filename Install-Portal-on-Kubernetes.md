@@ -19,3 +19,5 @@ These Kubernetes form factors have been tested and are officially supported:
 The following is a recommended workflow for installing API Portal in a Kubernetes cluster:
 
 ![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/dita/ca-enterprise-software/layer7-api-management/api-developer-portal/apip44/topics/helmworkflow.png)
+
+Start here: Prerequisites
