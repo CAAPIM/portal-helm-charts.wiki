@@ -165,4 +165,4 @@ To pull images from the latest release versions:
    helm install -f override.yaml .
    ```
 
-> Next step: [Deployment](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment)
+> Next step: [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/deploy-helm-chart)
