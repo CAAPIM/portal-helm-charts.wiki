@@ -1,5 +1,9 @@
 In this section, learn about configuring API Portal's Gateway license and generating self-signed certificates for installation on a Kubernetes cluster.
 
+* [Set Up Portal Gateway License](#set-up-portal-gateway-license)
+* [Generate Self-Signed Certificates](#generate-self-signed-certificates)
+* [Replacing Certificates](#replacing-certificates)
+
 ## Set Up Portal Gateway License
 To set up API Portal's Gateway license:
 1. Navigate to `/files`.
