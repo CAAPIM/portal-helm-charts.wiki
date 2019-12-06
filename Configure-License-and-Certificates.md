@@ -63,3 +63,5 @@ To replace self-signed certificates with production certificates:
 2. Overwrite the default certificate files.
 (Optional) If the import password and PEM passphrase has changed, update `values.yaml`.
 3. Re-deploy the application.
+
+Next step: [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
