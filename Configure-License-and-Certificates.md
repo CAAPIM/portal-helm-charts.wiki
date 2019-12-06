@@ -3,7 +3,7 @@ In this section, learn about configuring API Portal's Gateway license and genera
 ## Set Up Portal Gateway License
 To set up API Portal's Gateway license:
 1. Navigate to `/files`.
-2. Place your Gateway **license.gz** file in the directory. If you have a `license.xml` file, first extract the file by issuing the following command:
+2. Place your Gateway **license.gz** file in the directory. If you have a **license.xml** file, first extract the file by issuing the following command:
    ~~~~
    gzip < license.xml > License.gz
    ~~~~
@@ -14,13 +14,13 @@ Use the **create_self_signed_certs.sh** script located in `/scripts` to generate
 > Usage notes:
 > The subdomain value provided should be identical to user.domain in the values.yaml file. This generates an SSL wildcard certificate in the form of *.<user.domain> for the Dispatcher container.
 
-> For Mac clients: Ensure that you have the v3_ca extension defined in /etc/ssl/openssl.cnf for certificate generation:
-~~~~
-[ v3_ca ]
-basicConstraints = critical,CA:TRUE
-subjectKeyIdentifier = hash
+> For Mac clients: Ensure that you have the v3_ca extension defined in `/etc/ssl/openssl.cnf` for certificate generation:
+   ```
+   [ v3_ca ]
+   basicConstraints = critical,CA:TRUE
+   subjectKeyIdentifier = hash
         authorityKeyIdentifier = keyid:always,issuer:always
-~~~~
+   ```
 
 To run the script with parameters, the following options are supported:
 * `-l`: Location of the Helm charts files directory
@@ -53,7 +53,6 @@ The following table indicates the file format of the certificates ingested by AP
 | smtp-internal.pem | PEM | smtp | | CA signing certificate |
 | tps.crt | PEM | tenant-provisioner | |  server-side certificate |
 | tps.key | RSA key | tenant-provisioner | |  server-side key |
-|  |  |  |  |
 
 Certificates with "-ssl" suffix are public facing and should be CA-signed for production systems.
 
@@ -64,4 +63,4 @@ To replace self-signed certificates with production certificates:
 (Optional) If the import password and PEM passphrase has changed, update `values.yaml`.
 3. Re-deploy the application.
 
-> Next step: [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
+> **Next step:** [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
