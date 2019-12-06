@@ -24,7 +24,7 @@ The following is a recommended workflow for installing API Portal in a Kubernete
 * [Helm Chart Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Helm-Chart-Deployment-Prerequisites)
 * [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
 * [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
-* [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment)
+* [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/Deploy-Helm-Chart)
 * [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
 
 Start here: [Helm Chart Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Helm-Chart-Deployment-Prerequisites)
