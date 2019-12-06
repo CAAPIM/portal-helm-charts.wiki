@@ -1,6 +1,6 @@
 This section lists the prerequisites for installing API Portal in an existing Kubernetes cluster using the CA-provided Helm chart.
 
-Prior to deploying the Helm chart, ensure you fulfill the following [client](#client-requirements), [platform](#platform-requirements), [network](#network-requirements), and [migration requirements](#migration-requirements).
+Prior to deploying the Helm chart, ensure you fulfill the following [client](#client-requirements), [platform](#platform-requirements), [infrastructure](#infrastructure-requirements), and [migration requirements](#migration-requirements).
 
 ## Client Requirements
 * Clone or fork this repository.
