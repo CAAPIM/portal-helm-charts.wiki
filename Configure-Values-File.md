@@ -1,11 +1,11 @@
-This section describes configurable parameters in the values.yaml file and contains instructions on pulling the latest Portal images.
+This section describes configurable parameters in the `values.yaml` file and contains instructions on pulling the latest Portal images.
 
-**Note:**
+> **Note:**
 Important! Are you migrating from a Docker Swarm environment?
-You can migrate your existing Docker Swarm configurations by following [these instructions](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-kubernetes/configure-values-file/migrate-existing-docker-swarm-configurations.html).
+You can migrate your existing Docker Swarm configurations by following [these instructions](https://github.com/CAAPIM/portal-helm-charts/wiki/Migrate-Existing-Docker-Swarm-Configurations).
 
 ## Values File Parameters
-The values.yaml file contains the default values for the Portal Helm chart. These values may be overridden by users during Helm install or upgrade.
+The `values.yaml` file contains the default values for the Portal Helm chart. These values may be overridden by users during Helm install or upgrade.
 
 | Key | Description | Default |
 | --- | ------- | ----------- |
@@ -146,20 +146,23 @@ The values.yaml file contains the default values for the Portal Helm chart. Thes
 | `persistence.storage.zookeeper` | Persistence storage volume for Zookeeper | `2Gi` |
 
 ## Pulling the Latest Portal Images
-By default, values.yaml is configured to pull the latest Portal images. Should you like to perform manual pull, use an override.yaml file.
+By default, `values.yaml` is configured to pull the latest Portal images. Should you like to perform manual pull, use an `override.yaml` file.
 To pull images from the latest release versions:
-1. Create a override.yaml file with release tags, portal image repository, and pull secret. The value set in override.yaml would take precedence over values.yaml.Example of override.yaml content
-  ```
-     image:
-       portalRepository: apim-portal.packages.ca.com/apim-portal/
-       pullSecrets: bintray
-       smtp: smtp:4.4
-       rabbitmq: message-broker:4.4
-       dispatcher: dispatcher:4.4
-       pssg: pssg:4.4
-       apim: ingress:4.4
-       enterprise: portal-enterprise:4.4
-  ```
+1. Create a **override.yaml** file with release tags, portal image repository, and pull secret. The value set in override.yaml would take precedence over values.yaml.Example of override.yaml content
+   ```
+   image:
+     portalRepository: apim-portal.packages.ca.com/apim-portal/
+     pullSecrets: bintray
+     smtp: smtp:4.4
+     rabbitmq: message-broker:4.4
+     dispatcher: dispatcher:4.4
+     pssg: pssg:4.4
+     apim: ingress:4.4
+     enterprise: portal-enterprise:4.4
+   ```
 2. Run Helm override:
+   ```
+   helm install -f override.yaml .
+   ```
 
-   ```helm install -f override.yaml .```
+Next step: [Deployment](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment)
