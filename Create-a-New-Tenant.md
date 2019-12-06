@@ -1,10 +1,10 @@
 This section describes how to create a API Portal tenant in a Kubernetes cluster through Google Kubernetes Engine (GKE) or OpenShift Enterprise/OpenShift Container Platform (OCP).
 
 To create a tenant record:
-* Create and Generate JSON Payload
-* Post Payload to Tenant Creation API
-* Route New Hostname
-* Log In to New Tenant
+* [Create and Generate JSON Payload](#create-and-generate-json-payload)
+* [Post Payload to Tenant Creation API](#post-payload-to-tenant-creation-api)
+* [Route New Hostname](#route-new-hostname)
+* [Log In to New Tenant](#log-in-to-new-tenant)
 
 ## Create and Generate JSON Payload
 Create and generate JSON payload for the Tenant Creation API call using the tenant parameters defined next. 
