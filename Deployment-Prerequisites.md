@@ -33,4 +33,4 @@ If you are upgrading or migrating from an existing Docker Swarm environment, ens
 * Your existing API Portal configurations. See [Migrate from Docker Swarm](https://github.com/CAAPIM/portal-helm-charts/wiki/Migrate-Existing-Docker-Swarm-Configurations).
 * Your internal or external Jarvis data. See [Migrate Jarvis Data](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/post-installation-tasks/migrate-jarvis-data.html).
 
-> Next step: [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
+> **Next step:** [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
