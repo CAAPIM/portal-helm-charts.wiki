@@ -4,6 +4,6 @@
 * [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
 * [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
 * [Deployment](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment)
-* [Creating a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Creating-a-New-Tenant)
+* [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
 * [Appendix: Prepare Ingress on GKE](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix-A:-GKE-Ingress-Controller)
 * [Appendix: Migrate from Docker Swarm](https://github.com/CAAPIM/portal-helm-charts/wiki/Migrate-Existing-Docker-Swarm-Configurations)
