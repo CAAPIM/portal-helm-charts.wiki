@@ -14,7 +14,7 @@ In order to perform the migration, you'll need to fulfill all [Deployment Prereq
 * An existing Gateway License
 
 ## Configuration Migration Mapping
-Follow [this mapping](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-kubernetes/configure-values-file/configurations-mapping.html) to translate your Docker Swarm parameters into **values.yaml**.
+Follow [this mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Configurations-Mapping) to translate your Docker Swarm parameters into **values.yaml**.
 
 ## Configuration Migration Instructions
 These instructions require you to configure **values.yaml**, add files to `/files`, and migrate your Jarvis analytics data to Druid.
