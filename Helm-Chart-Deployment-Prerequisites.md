@@ -10,13 +10,13 @@ Prior to deploying the Helm chart, ensure you fulfill the following client, plat
 * Update ```templates/docker-secret.yaml``` with login credentials to apim-portal.packages.ca.com
     
    Linux/Mac CLI commands from top-level directory of this repository:
-       ```
+~~~~
        export AUTH_STRING=$(echo -n "<USERNAME>:<PASSWORD>" | base64)
        export DOCKERCONFIGJSON=$(echo -n "{\"auths\":{\"apim-portal.packages.ca.com\":{\"auth\":\"$AUTH_STRING\"}}}" | base64 -w 0)
        echo "  .dockerconfigjson: $DOCKERCONFIGJSON" >> templates/docker-secret.yaml
-       ```
+~~~~
    The docker-secrets.yaml file should look like the following:
-       ```
+~~~~
        apiVersion: v1
        kind: Secret
        metadata:
@@ -24,7 +24,7 @@ Prior to deploying the Helm chart, ensure you fulfill the following client, plat
        type: kubernetes.io/dockerconfigjson
        data:
          .dockerconfigjson: <Long base64 string with credentials>
-       ```
+~~~~
 # Platform Requirements
 * In order to use the Portal Helm chart, you should have a Kubernetes platform readily available, with Helm server (Tiller) 2.8.0 or higher installed.
 > For a quick local deployment, try on [Minikube](https://kubernetes.io/docs/setup/learning-environment/minikube/).
