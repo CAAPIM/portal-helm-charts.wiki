@@ -7,7 +7,7 @@ In this section, learn about configuring API Portal's Gateway license and genera
 ## Set Up Portal Gateway License
 To set up API Portal's Gateway license:
 1. Navigate to `/files`.
-2. Place your Gateway **license.gz** file in the directory. If you have a **license.xml** file, first zip the file by issuing the following command:
+2. Place your Gateway **License.gz** file in the directory. If you have a **license.xml** file, first zip the file by issuing the following command:
    ~~~~
    gzip < license.xml > License.gz
    ~~~~
