@@ -80,7 +80,7 @@ To route new hostname in GKE:
      portalIP tenant1.example.com
    ```
 
-To route new hostname in OCP:
+To route new hostname in OpenShfit:
 
 Create an OpenShift route to expose the newly created tenant to Dispatcher port 8443.
  
