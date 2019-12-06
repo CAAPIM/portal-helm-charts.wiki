@@ -41,7 +41,7 @@ Save the file as **payload.json**. A sample payload is shown next:
 ```
 ## Post Payload to Tenant Creation API
 
-To request tenant creation, run the following POST request using the API https://\<portal-ssg host\>:\<portal-ssg port\>/provision/tenants:
+To request tenant creation, run the following POST request using the API `https://<portal-ssg host>:<portal-ssg port>/provision/tenants`:
 ```
 curl -X POST -k https://<portal-ssg host>:<portal-ssg port>/provision/tenants --cert apim-tps.crt --key apim-tps.key -H "Accept: application/json" -H "Content-Type: application/json" -d "@./payload.json"
 ```
