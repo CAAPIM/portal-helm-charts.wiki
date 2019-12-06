@@ -4,15 +4,16 @@ In this section, learn about configuring API Portal's Gateway license and genera
 To set up API Portal's Gateway license:
 1. Navigate to `/files`.
 2. Place your Gateway **license.gz** file in the directory. If you have a `license.xml` file, first extract the file by issuing the following command:
-~~~~
-gzip < license.xml > License.gz
-~~~~
+   ~~~~
+   gzip < license.xml > License.gz
+   ~~~~
 
 ## Generate Self-Signed Certificates
 Use the **create_self_signed_certs.sh** script located in `/scripts` to generate all non-public facing self-signed certs in a specified location.
 
 > Usage notes:
 > The subdomain value provided should be identical to user.domain in the values.yaml file. This generates an SSL wildcard certificate in the form of *.<user.domain> for the Dispatcher container.
+
 > For Mac clients: Ensure that you have the v3_ca extension defined in /etc/ssl/openssl.cnf for certificate generation:
 ~~~~
 [ v3_ca ]
@@ -22,9 +23,9 @@ subjectKeyIdentifier = hash
 ~~~~
 
 To run the script with parameters, the following options are supported:
-* -l: Location of the Helm charts files directory
-* -s: Subdomain of the Portal
-* -p: Certificate password
+* `-l`: Location of the Helm charts files directory
+* `-s`: Subdomain of the Portal
+* `-p`: Certificate password
 
 The file extensions are as follows:
 
@@ -60,5 +61,5 @@ Certificates with "-ssl" suffix are public facing and should be CA-signed for pr
 To replace self-signed certificates with production certificates:
 1. Ensure that you have prepared all the certificates needed for production. See Create and Sign Certificates for Production.
 2. Overwrite the default certificate files.
-(Optional) If the import password and PEM passphrase has changed, update values.yaml.
+(Optional) If the import password and PEM passphrase has changed, update `values.yaml`.
 3. Re-deploy the application.
