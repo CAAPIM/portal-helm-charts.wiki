@@ -15,7 +15,7 @@ Prior to deploying the Helm chart, ensure you fulfill the following client, plat
        export DOCKERCONFIGJSON=$(echo -n "{\"auths\":{\"apim-portal.packages.ca.com\":{\"auth\":\"$AUTH_STRING\"}}}" | base64 -w 0)
        echo "  .dockerconfigjson: $DOCKERCONFIGJSON" >> templates/docker-secret.yaml
 
-   The docker-secrets.yaml file should look like below:
+   The docker-secrets.yaml file should look like the following:
     
        apiVersion: v1
        kind: Secret
