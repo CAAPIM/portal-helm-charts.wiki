@@ -12,7 +12,7 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 
 | Key | Description | Default |
 | --- | ----------- | ------- |
-| `kubeNamespace` | Unique value for your own cluster |  |
+| `kubeNamespace` | Unique value for each Portal instance | `ca-apim` |
 | `ingress` | Enable usage of Ingress on GKE. See Deployment on GKE. | `false` |
 | `analytics.replicaCount` | Number of analytics deployment | `1` |
 | `analytics.dnsPolicy` | Analytics pod's DNS policy | `ClusterFirst` |
