@@ -1,4 +1,4 @@
-This section describes how to create a API Portal tenant in a Kubernetes cluster through Google Kubernetes Engine (GKE) or OpenShift Enterprise/OpenShift Container Platform (OCP).
+This section describes how to create a API Portal tenant in a Kubernetes cluster through Google Kubernetes Engine (GKE) or OpenShift Origins (OKD).
 
 To create a tenant record:
 * [Create and Generate JSON Payload](#create-and-generate-json-payload)
@@ -48,7 +48,7 @@ curl -X POST -k https://<portal-ssg host>:<portal-ssg port>/provision/tenants --
 
 > **Note For GKE:** Assuming that Portal has been deployed on GKE after generating certificates and for tenant creation, the default apim-tps.cert and apim-tps.key are used. These should be available in your `/files` directory.
 
-> **Note For OCP:** Assuming that Portal has been deployed on OpenShift after generating certificates which was packaged to the preferred Artifactory and for tenant creation, the default **apim-tps.cert** and **apim-tps.key** are used. These should be available in your `/files` directory.
+> **Note For OKD:** Assuming that Portal has been deployed on OpenShift after generating certificates which was packaged to the preferred Artifactory and for tenant creation, the default **apim-tps.cert** and **apim-tps.key** are used. These should be available in your `/files` directory.
 
 Sample output:
    ```
