@@ -5,7 +5,7 @@ This section describes configurable parameters in the **values.yaml** file and c
 
 > **Note:**
 Important! Are you migrating from a Docker Swarm environment?
-You can migrate your existing Docker Swarm configurations by following [these instructions](https://github.com/CAAPIM/portal-helm-charts/wiki/Migrate-Existing-Docker-Swarm-Configurations).
+You can migrate your existing Docker Swarm configurations by following [these instructions](https://github.com/CAAPIM/portal-helm-charts/wiki/appendix:-migrate-from-docker-swarm).
 
 ## Values File Parameters
 The **values.yaml** file contains the default values for the Portal Helm chart. These values may be overridden by users during Helm install or upgrade.
