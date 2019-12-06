@@ -21,7 +21,7 @@ Prior to deploying the Helm chart, ensure you fulfill the following [client](#cl
 * 32GB memory
 * If firewall is enabled, open these ports on the cluster nodes: 8443, 9443.
 
-## Network Requirements
+## Infrastructure Requirements
 For production environment, you will also need:
 * External tenant domain Ingress certificates. See [Create and Sign Certificates for Production](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/create-and-sign-certificates-for-production.html).
 * DNS servers set up. See the resolvable hostnames listed in [Configure Your DNS Server](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-your-dns-server.html).
