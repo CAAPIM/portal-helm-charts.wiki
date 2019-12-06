@@ -45,4 +45,4 @@ This chart exposes the following services:
 * Ingestion Server
 * Analytics Server
 
-> Next Step: [Create A New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
+> Next Step: [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
