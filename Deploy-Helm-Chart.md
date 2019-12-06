@@ -1,5 +1,8 @@
 This topic describes the deployment of the Portal Helm chart and the services exposed.
 
+* [Deployment](#Deployment)
+* [Services Exposed](#Services-Exposed)
+
 ## Deployment
 > **Note:**
 Reminder: Before deploying the chart, ensure you have:
