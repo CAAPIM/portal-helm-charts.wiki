@@ -1,11 +1,11 @@
-This section describes configurable parameters in the `values.yaml` file and contains instructions on pulling the latest Portal images.
+This section describes configurable parameters in the **values.yaml** file and contains instructions on pulling the latest Portal images.
 
 > **Note:**
 Important! Are you migrating from a Docker Swarm environment?
 You can migrate your existing Docker Swarm configurations by following [these instructions](https://github.com/CAAPIM/portal-helm-charts/wiki/Migrate-Existing-Docker-Swarm-Configurations).
 
 ## Values File Parameters
-The `values.yaml` file contains the default values for the Portal Helm chart. These values may be overridden by users during Helm install or upgrade.
+The **values.yaml** file contains the default values for the Portal Helm chart. These values may be overridden by users during Helm install or upgrade.
 
 | Key | Description | Default |
 | --- | ------- | ----------- |
@@ -146,9 +146,11 @@ The `values.yaml` file contains the default values for the Portal Helm chart. Th
 | `persistence.storage.zookeeper` | Persistence storage volume for Zookeeper | `2Gi` |
 
 ## Pulling the Latest Portal Images
-By default, `values.yaml` is configured to pull the latest Portal images. Should you like to perform manual pull, use an `override.yaml` file.
+By default, **values.yaml** is configured to pull the latest Portal images. Should you like to perform manual pull, use an **override.yaml** file.
 To pull images from the latest release versions:
-1. Create a **override.yaml** file with release tags, portal image repository, and pull secret. The value set in override.yaml would take precedence over values.yaml.Example of override.yaml content
+1. Create a **override.yaml** file with release tags, portal image repository, and pull secret. The value set in **override.yaml** would take precedence over **values.yaml**. 
+  
+   Example of **override.yaml** content:
    ```
    image:
      portalRepository: apim-portal.packages.ca.com/apim-portal/
@@ -165,4 +167,4 @@ To pull images from the latest release versions:
    helm install -f override.yaml .
    ```
 
-> Next step: [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/deploy-helm-chart)
+> **Next step:** [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/deploy-helm-chart)
