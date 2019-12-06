@@ -30,7 +30,7 @@ Prior to deploying the Helm chart, ensure you fulfill the following client, plat
 For a quick local deployment, try on Minikube.
 * A Gateway license file.
 * An Ingress controller readily available.
-Are you on GKE and do not yet have an Ingress controller set up? See Prepare Ingress on GKE.
+> Are you on GKE and do not yet have an Ingress controller set up? See [Appendix A: Prepare Ingress on GKE](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix-A:-GKE-Ingress-Controller).
 * 32GB memory
 * If firewall is enabled, open these ports on the cluster nodes: 8443, 9443.
 
