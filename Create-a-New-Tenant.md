@@ -87,4 +87,4 @@ Create an OpenShift route to expose the newly created tenant to Dispatcher port 
 ## Log In to New Tenant
 Log in to Portal using the newly created tenant. Default username is **admin** and password is **7layer**.
    
-> Last but not least: Enroll an API Gateway. Instructions can be found at [Enroll a CA API Gateway](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/post-installation-tasks/enroll-a-ca-api-gateway.html) in the Broadcom TechDocs.
+> **Last but not least:** Enroll an API Gateway. Instructions can be found at [Enroll a CA API Gateway](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/post-installation-tasks/enroll-a-ca-api-gateway.html) in the Broadcom TechDocs.
