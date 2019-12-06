@@ -4,7 +4,7 @@ Choose from the following options:
 * Use Nginx controller
 * Use default GCE controller
 
-# Use Nginx Controller
+## Use Nginx Controller
 To prepare Portal Ingress using Nginx controller: 
 1 Deploy an Nginx controller with SSL passthrough enabled:
 ~~~~
@@ -30,7 +30,8 @@ annotations:
     kubernetes.io/ingress.class: nginx
 ~~~~
 4. (Optional) if the domain is not public, you will need to add route in `/etc/hosts` file.
-# Use GCE Controller
+
+## Use GCE Controller
 To prepare Ingress using default GCE controller:
 1. Enable GKE Ingress and turn off OS3 routes in `k8s-helm-portal/values.yml`:
 ~~~~# GKE Ingress
