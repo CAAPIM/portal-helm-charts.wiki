@@ -11,9 +11,9 @@ Prior to deploying the Helm chart, ensure you fulfill the following [client](#cl
    > Contact Broadcom/CA Support if you do not currently have login credentials to apim-portal.packages.ca.com.
 
 ## Platform Requirements
-* In order to use the Portal Helm chart, you should have a Kubernetes platform readily available, with Helm server (Tiller) 2.8.0 or higher installed.
+* In order to use the Portal Helm chart, you should have a Kubernetes platform readily available, with Tiller (>= 2.8.0) installed.
 
-   > For a quick local deployment, try on [Minikube](https://kubernetes.io/docs/setup/learning-environment/minikube/).
+   > Note: Helm client and Tiller versions need to be compatible
 * A Gateway license file.
 * An Ingress controller readily available.
 
