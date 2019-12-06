@@ -1,22 +1,22 @@
 Follow these steps to migrate your existing Docker Swarm configurations into **values.yaml**. If you do not have existing Docker Swarm configurations, go back to [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File).
 
-* [Configuration Migration Prerequisites](#configuration-migration-prerequisites)
-* [Configuration Migration Mapping](#configuration-migration-mapping)
-* [Configuration Migration Instructions](#configuration-migration-instructions)
+* [Migration Prerequisites](#migration-prerequisites)
+* [Migrating Portal Configurations](#migrating-portal-configurations)
+* [Migration Instructions](#migration-instructions)
 
 > **Note:** Disclaimer: This procedure was tested to migrate configurations from a Portal 4.3.2 Docker Swarm environment to a Portal 4.4 Kubernetes environment.
 
-## Configuration Migration Prerequisites
+## Migration Prerequisites
 In order to perform the migration, you'll need to fulfill all [Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment-Prerequisites) as well as have an existing Docker Swarm environment with:
 * An existing external database
 * An existing 4.3.2 Portal stack running on Docker Swarm
 * An existing external Jarvis analytics server
 * An existing Gateway License
 
-## Configuration Migration Mapping
+## Migrating Portal Configurations
 Follow [this mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Configurations-Mapping) to translate your Docker Swarm parameters into **values.yaml**.
 
-## Configuration Migration Instructions
+## Migration Instructions
 These instructions require you to configure **values.yaml**, add files to `/files`, and migrate your Jarvis analytics data to Druid.
 1. In `values.yaml`, enable the existing legacy host names and legacy database names that you have been using in Docker Swarm:
 
