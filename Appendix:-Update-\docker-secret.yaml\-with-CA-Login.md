@@ -7,7 +7,7 @@ export DOCKERCONFIGJSON=$(echo -n "{\"auths\":{\"apim-portal.packages.ca.com\":{
 echo "  .dockerconfigjson: $DOCKERCONFIGJSON" >> templates/docker-secret.yaml
 ```
 
-The `docker-secrets.yaml` file should look like the following:
+The `docker-secret.yaml` file should look like the following:
 ~~~~
 apiVersion: v1
 kind: Secret
