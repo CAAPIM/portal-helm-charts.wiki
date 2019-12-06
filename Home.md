@@ -1,4 +1,4 @@
-Welcome to the API Portal Helm Charts wiki!
+Welcome to the API Portal Helm Charts wiki.
 
 API Portal supports a Bring Your Own Kubernetes (BYOK) deployment with a preconfigured Portal Helm chart.
 
