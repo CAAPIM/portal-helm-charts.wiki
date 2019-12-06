@@ -45,3 +45,5 @@ For production environment, you will also need:
 If you are upgrading or migrating from an existing Docker Swarm environment, ensure you have migrated:
 * Your existing API Portal configurations
 * Your internal or external Jarvis data
+
+Next step: [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
