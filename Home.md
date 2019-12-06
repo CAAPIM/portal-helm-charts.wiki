@@ -8,7 +8,7 @@ API Portal supports a Bring Your Own Kubernetes (BYOK) deployment with a preconf
 
 The following components are involved in the deployment:
 * Portal Helm chart templates, which gather the latest Portal image and services.
-* The `values.yaml` configuration file, which allows configuration of host names and other parameters. This file is comparable to `portal.conf` in a Docker Swarm deployment.
+* The **values.yaml** configuration file, which allows configuration of host names and other parameters. This file is comparable to **portal.conf** in a Docker Swarm deployment.
 * Helm client and helm server (tiller), which deploys the chart onto a Kubernetes cluster.
 * External supporting services such as external database and mail server.
 
@@ -27,4 +27,4 @@ The following is a recommended workflow for installing API Portal in a Kubernete
 * [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/Deploy-Helm-Chart)
 * [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
 
-> Start here: [Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment-Prerequisites)
+> **Start here:** [Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment-Prerequisites)
