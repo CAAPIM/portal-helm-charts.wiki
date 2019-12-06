@@ -1,4 +1,4 @@
-Follow this mapping to translate your Docker Swarm parameters into values.yaml.
+Follow this mapping to translate your Docker Swarm parameters into **values.yaml**.
 
 | Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
 | --- | ------- | ---- | ---------- |
