@@ -1,5 +1,8 @@
 This section describes configurable parameters in the **values.yaml** file and contains instructions on pulling the latest Portal images.
 
+* [Values File Parameters](#values-file-parameters)
+* [Pulling the Latest Portal Images](#pulling-the-latest-portal-images)
+
 > **Note:**
 Important! Are you migrating from a Docker Swarm environment?
 You can migrate your existing Docker Swarm configurations by following [these instructions](https://github.com/CAAPIM/portal-helm-charts/wiki/Migrate-Existing-Docker-Swarm-Configurations).
