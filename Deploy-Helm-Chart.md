@@ -6,9 +6,9 @@ This topic describes the deployment of the Portal Helm chart and the services ex
 ## Deployment
 > **Note:**
 Reminder: Before deploying the chart, ensure you have:
-[fulfilled the prerequisites](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-kubernetes/helm-chart-deployment-prerequisites.html),
-[set up your licenses and certificates](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-kubernetes/configure-license-and-certificates.html); and
-[configured your values file](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-kubernetes/deploy-helm-chart.html).
+[fulfilled the prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment-Prerequisites),
+[set up your licenses and certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates); and
+[configured your values file](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File).
 
 To deploy Portal Helm chart:
 1. From the top level of this repository, run: 
