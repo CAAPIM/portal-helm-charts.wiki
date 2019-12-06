@@ -8,7 +8,7 @@ Reminder: Before deploying the chart, ensure you have:
 [configured your values file](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-kubernetes/deploy-helm-chart.html).
 
 To deploy Portal Helm chart, run the following command:
-' helm install . '
+``` helm install . ```
 
 ## Services
 This chart exposes the following services: 
