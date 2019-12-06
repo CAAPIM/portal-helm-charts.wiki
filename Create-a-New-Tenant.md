@@ -46,11 +46,9 @@ To request tenant creation, run the following POST request using the API `https:
 curl -X POST -k https://<portal-ssg host>:<portal-ssg port>/provision/tenants --cert apim-tps.crt --key apim-tps.key -H "Accept: application/json" -H "Content-Type: application/json" -d "@./payload.json"
 ```
 
-> **Note For GKE:** Assuming that Portal has been deployed on GKE after generating certificates and for tenant creation, the default apim-tps.cert and apim-tps.key are used. These should be available in your `/files` directory.
+> **Note:**   The portal should be deployed using ```apim-tps.cert``` and ```apim-tps.key``` in the ```files``` directory. These files can be generated using ```create_self_signed_certs.sh``` mentioned [here](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates).
 
-> **Note For OKD:** Assuming that Portal has been deployed on OpenShift after generating certificates which was packaged to the preferred Artifactory and for tenant creation, the default **apim-tps.cert** and **apim-tps.key** are used. These should be available in your `/files` directory.
-
-Sample output:
+A successful tenant creation will produce a response similar to the following:
    ```
     {"uuid":"5f2b152e-4272-41d1-a6b3-cc07ce6eb8ce","tenantId":"tenant1","portalName":"myportal","auditLogLevel":"TRACE",
     "performanceLogLevel":"ERROR","portalLogLevel":"ERROR","adminEmail":"email@ca.ca","noReplyEmail":"email@ca.ca",
