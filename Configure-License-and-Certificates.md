@@ -26,11 +26,6 @@ Use the **create_self_signed_certs.sh** script located in `/scripts` to generate
         authorityKeyIdentifier = keyid:always,issuer:always
    ```
 
-To run the script with parameters, the following options are supported:
-* `-l`: Location of the Helm charts files directory
-* `-s`: Subdomain of the Portal
-* `-p`: Certificate password
-
 The file extensions are as follows:
 
 | File extension | Description |
