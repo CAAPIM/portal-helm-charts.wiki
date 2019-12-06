@@ -8,4 +8,4 @@
    * [Appendix A: Update docker-secret.yaml](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Update-docker-secret.yaml)
    * [Appendix B: Prepare Ingress on GKE](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Prepare-Ingress-on-GKE)
    * [Appendix C: Migrate from Docker Swarm](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Migrate-Configurations-from-Docker-Swarm)
-   * [Appendix D: Configurations Mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Configurations-Mapping)
+   * [Appendix D: Configurations Mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Configurations-Mapping)
