@@ -18,7 +18,7 @@ Follow [this mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix
 
 ## Migration Instructions
 These instructions require you to configure **values.yaml**, add files to `/files`, and migrate your Jarvis analytics data to Druid.
-1. In `values.yaml`, enable the existing legacy host names and legacy database names that you have been using in Docker Swarm:
+1. In **values.yaml**, enable the existing legacy host names and legacy database names that you have been using in Docker Swarm:
 
    ```
    legacyHostnames: true
