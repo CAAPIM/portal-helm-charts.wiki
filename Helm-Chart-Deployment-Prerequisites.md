@@ -3,18 +3,18 @@ This section lists the prerequisites for installing API Portal in an existing Ku
 Prior to deploying the Helm chart, ensure you fulfill the following client, platform, production, and migration requirements.
 
 # Client Requirements
-* Clone the APIM Portal Helm Charts repository.
+* Clone this repository.
 * Have [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/) installed.
 * Have [Helm client](https://helm.sh/docs/install/) installed.
-* Update `templates/docker-secret.yaml` with login credentials to apim-portal.packages.ca.com.
-> Contact Broadcom/CA Support if you do not currently have login credentials to apim-portal.packages.ca.com.
+* [Update `templates/docker-secret.yaml` with login credentials to apim-portal.packages.ca.com](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Update-docker-secret.yaml-with-CA-Login).
+   > Contact Broadcom/CA Support if you do not currently have login credentials to apim-portal.packages.ca.com.
 
 # Platform Requirements
 * In order to use the Portal Helm chart, you should have a Kubernetes platform readily available, with Helm server (Tiller) 2.8.0 or higher installed.
-> For a quick local deployment, try on [Minikube](https://kubernetes.io/docs/setup/learning-environment/minikube/).
+   > For a quick local deployment, try on [Minikube](https://kubernetes.io/docs/setup/learning-environment/minikube/).
 * A Gateway license file.
 * An Ingress controller readily available.
-> Are you on GKE and do not yet have an Ingress controller set up? See [Appendix A: Prepare Ingress on GKE](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix-A:-GKE-Ingress-Controller).
+   > Are you on GKE and do not yet have an Ingress controller set up? See [Appendix A: Prepare Ingress on GKE](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix-A:-GKE-Ingress-Controller).
 * 32GB memory
 * If firewall is enabled, open these ports on the cluster nodes: 8443, 9443.
 
