@@ -1,5 +1,9 @@
 Follow these steps to migrate your existing Docker Swarm configurations into **values.yaml**. If you do not have existing Docker Swarm configurations, go back to [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File).
 
+* [Configuration Migration Prerequisites](#configuration-migration-prerequisites)
+* [Configuration Migration Mapping](#configuration-migration-mapping)
+* [Configuration Migration Instructions](#configuration-migration-instructions)
+
 > **Note:** Disclaimer: This procedure was tested to migrate configurations from a Portal 4.3.2 Docker Swarm environment to a Portal 4.4 Kubernetes environment.
 
 ## Configuration Migration Prerequisites
