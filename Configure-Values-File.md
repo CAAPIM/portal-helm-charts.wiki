@@ -11,7 +11,7 @@ You can migrate your existing Docker Swarm configurations by following [these in
 The **values.yaml** file contains the default values for the Portal Helm chart. These values may be overridden by users during Helm install or upgrade.
 
 | Key | Description | Default |
-| --- | ------- | ----------- |
+| --- | ----------- | ------- |
 | `kubeNamespace` | Unique value for your own cluster |  |
 | `ingress` | Enable usage of Ingress on GKE. See Deployment on GKE. | `false` |
 | `analytics.replicaCount` | Number of analytics deployment | `1` |
