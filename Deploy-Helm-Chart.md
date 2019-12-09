@@ -26,26 +26,4 @@ To deploy Portal Helm chart:
 3. Add all API Portal routes to your DNS service. If the domain is not public, you will need to add all routes in the `/etc/hosts` file of any systems that need to talk to the API Portal.
 4. Verify that the API Portal can be accessed via `https://<DEFAULT_TENANT_ID>-<NAMESPACE>.<PORTAL_DOMAIN>` (for example, https://apim-portal.example.com).
 
-## Services Exposed
-This chart exposes the following services: 
-* PSSG
-* APIM Ingress 
-* portal-data
-* portal-enterprise
-* Tenant Provisioning Service
-* Dispatcher
-* Authenticator
-* RBAC
-* Solr
-* RabbitMQ 
-* Druid Broker
-* Druid Coordinator
-* Druid Historical
-* Druid Middle Manager
-* Zookeeper
-* Kafka
-* Minio
-* Ingestion Server
-* Analytics Server
-
 > **Next Step:** [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
