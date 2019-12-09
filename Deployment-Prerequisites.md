@@ -19,6 +19,7 @@ Prior to deploying the Helm chart, ensure you fulfill the following [client](#cl
 
    > Are you on GKE and do not yet have an Ingress controller set up? See [Appendix A: Prepare Ingress on GKE](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Prepare-Ingress-on-GKE).
 * 32GB memory
+* (Optional) Adjust hard disk size to organizational needs - contact support for calculator
 * If firewall is enabled, open these ports on the cluster nodes: 8443, 9443.
 
 ## Infrastructure Requirements
