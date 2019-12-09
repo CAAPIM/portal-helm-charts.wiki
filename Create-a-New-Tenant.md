@@ -65,7 +65,7 @@ Route the new API Portal homepage hostname through ingress-controller and portal
 To route new hostname in GKE:
 1. Expose the newly created tenant in portal-ingress Kubernetes Ingress.
 Navigate to *Kubernetes Engine* > *Services & Ingress* > *YAML* and press Edit.
-Add a new route under spec.rules using the following template:
+Add a new route under `spec.rules` using the following template:
    ```
     - host: tenant1.example.com
       http:
