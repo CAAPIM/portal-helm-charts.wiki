@@ -9,7 +9,7 @@ Review the following prior to starting:
 
 ## Deployment Topology
 
-![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/dita/ca-enterprise-software/layer7-api-management/api-developer-portal/apip44/topics/deployment-topology-2.png)
+![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/dita/ca-enterprise-software/layer7-api-management/api-developer-portal/apip44/topics/deployment-topology-3.png)
 
 The following components are involved in the deployment:
 * Portal Helm chart templates, which gather the latest Portal image and services.
