@@ -48,7 +48,7 @@ To prepare Ingress using default GCE controller:
 2. Add an additional annotation in the `k8s-helm-portal/templates/dispatcher-service.yml`.
    ```
    annotations:
-	service.alpha.kubernetes.io/app-protocols: '{"{{ .Values.dispatcher.service.portName }}":"HTTPS"}'
+	service.alpha.kubernetes.io/app-protocols: '{"portal-https":"HTTPS"}'
    ```
 
 3. Configure the **templates/dispatcher-deployment.yml** by changing readiness and liveness probe from executing a healthcheck inside the container:
