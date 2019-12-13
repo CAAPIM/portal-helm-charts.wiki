@@ -23,7 +23,7 @@ Use the **create_self_signed_certs.sh** script located in `/scripts` to generate
    [ v3_ca ]
    basicConstraints = critical,CA:TRUE
    subjectKeyIdentifier = hash
-        authorityKeyIdentifier = keyid:always,issuer:always
+   authorityKeyIdentifier = keyid:always,issuer:always
    ```
 
 The file extensions are as follows:
