@@ -1,1 +1,0 @@
-As part of the prerequisites, download the **docker-secret.yaml** file from the CA Support Download site and place them in the `portal-helm-charts/templates/` directory. This will provide read credentials to apim-portal.packages.ca.com
