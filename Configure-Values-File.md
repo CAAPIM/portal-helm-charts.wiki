@@ -8,12 +8,26 @@ Important! Are you migrating from a Docker Swarm environment?
 You can migrate your existing Docker Swarm configurations by following [these instructions](https://github.com/CAAPIM/portal-helm-charts/wiki/appendix:-migrate-from-docker-swarm).
 
 ## Values File Parameters
-The **values.yaml** file contains the default values for the Portal Helm chart. These values may be overridden by users during Helm install or upgrade.
+The **values.yaml** file contains the default values for the Portal Helm chart. These values may be overridden by users during Helm install or upgrade. They fall into several categories:
+
+* [Platform selectors](#platform-selectors)
+* [Container deployment configurations](#container-deployment-configurations) 
+* [Application configurations](#application-configurations)
+* [Telemetry](#telemetry)
+* [Certificates](#certificates)
+* [Hard disk size](#hard-disk-size)
+
+### Platform selectors
+> Note: Default configuration is set to deploy to OpenShift
 
 | Key | Description | Default |
 | --- | ----------- | ------- |
-| `kubeNamespace` | Unique value for each Portal instance | `ca-apim` |
-| `ingress` | Enable usage of Ingress on GKE. See Deployment on GKE. | `false` |
+| `ingress.enabled` | Enable usage of Ingress on GKE. See Deployment on GKE. | `false` |
+| `route.enabled` | Enable deployment of OpenShift routes | `true` |
+
+### Container deployment configurations
+| Key | Description | Default |
+| --- | ----------- | ------- |
 | `analytics.replicaCount` | Number of analytics deployment | `1` |
 | `analytics.dnsPolicy` | Analytics pod's DNS policy | `ClusterFirst` |
 | `analytics.image.pullPolicy` | Analytics image pull policy | `Always` |
@@ -92,22 +106,26 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 | `image.pullSecrets` | Secret used to pull from docker registry. Leave empty to use default in service account. | `bintray` |
 | `image.postgres` | PostgreSQL image | `postgres:latest` |
 | `image.mysql` | MySQL image | `mysqldb:latest` |
-| `image.smtp` | SMTP image | `smtp:latest` |
-| `image.rabbitmq` | rabbitmq image | `message-broker:latest` |
-| `image.dispatcher` | dispatcher image | `dispatcher:latest` |
-| `image.pssg` | PSSG image | `pssg:latest` |
-| `image.apim` | APIM ingress image | `ingress:latest` |
-| `image.enterprise` | portal-enterprise image | `portal-enterprise:latest` |
-| `image.data` | portal-data image | `portal-data:latest` |
-| `image.tps` | tenant provisioner image | `tenant-provisioning-service:latest` |
-| `image.solr` | Solr image | `solr:latest` |
-| `image.analytics` | Analytics image | `analytics-server:latest` |
-| `image.authenticator` | Authenticator image | `authenticator:latest` |
-| `image.asyncServer` | Async server image | `async-server:latest` |
-| `image.dbUpgrade` | db upgrade image | `db-upgrade-portal:latest` |
-| `image.rbacUpgrade` | Analytics image, per Portal version | `db-upgrade-rbac:latest` |
-| `image.upgradeVerify` | Upgrade verification image | `broadcomapim/upgrade-verify:1.0` |
-| `user.kubeNamespace` | Kubernetes namespace | `ca_apim` |
+| `image.smtp` | SMTP image | `smtp:<latest>` |
+| `image.rabbitmq` | rabbitmq image | `message-broker:<latest>` |
+| `image.dispatcher` | dispatcher image | `dispatcher:<latest>` |
+| `image.pssg` | PSSG image | `pssg:<latest>` |
+| `image.apim` | APIM ingress image | `ingress:<latest>` |
+| `image.enterprise` | portal-enterprise image | `portal-enterprise:<latest>` |
+| `image.data` | portal-data image | `portal-data:<latest>` |
+| `image.tps` | tenant provisioner image | `tenant-provisioning-service:<latest>` |
+| `image.solr` | Solr image | `solr:<latest>` |
+| `image.analytics` | Analytics image | `analytics-server:<latest>` |
+| `image.authenticator` | Authenticator image | `authenticator:<latest>` |
+| `image.asyncServer` | Async server image | `async-server:<latest>` |
+| `image.dbUpgrade` | db upgrade image | `db-upgrade-portal:<latest>` |
+| `image.rbacUpgrade` | Analytics image, per Portal version | `db-upgrade-rbac:<latest>` |
+| `image.upgradeVerify` | Upgrade verification image | `broadcomapim/upgrade-verify:<latest>` |
+
+### Application configuration
+| Key | Description | Default |
+| --- | ----------- | ------- |
+| `user.kubeNamespace` | Kubernetes namespace | `dev-portal` |
 | `user.legacyHostnames` | Your existing Docker Swarm host name (if applicable) | `false` |
 | `user.legacyDatabaseNames` | Your existing Docker Swarm database name (if applicable) | `false` |
 | `user.Domain` | The URL domain | `example.com` |
@@ -128,20 +146,32 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 | `user.smtpUsername` | SMTP user | `notinstalled` |
 | `user.hostnameWhitelist` |  |  |
 | `user.defaultTenantId` | **Important!** Do not change the default tenant ID unless you have been using a different tenant ID in your previous install/deployment. See [Configure Your DNS Server](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-your-dns-server.html) for tenant ID character limitations.  | `apim` |
+
+### Telemetry
+| Key | Description | Default |
+| --- | ----------- | ------- |
 | `telemetry.telemetry_pla_enabled` | For PLA customers: Set to true to turn on telemetry service as per your agreement, otherwise false. **Tip:** For more information on telemetry, see [Licensing and Telemetry](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/introduction-ca-api-developer-portal/licensing-and-telemetry.html) and [Configure Telemetry](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/install-and-configure-api-portal/configure-telemetry.html). | `false` |
-| `telemetry.telemetry_usage_type` | The telemetry service behaviour. If left empty, it will be set to "PRODUCTION" by default. | `NONPRODUCTION` |
+| `telemetry.telemetry_usage_type` | The telemetry service behaviour. If left empty, it will be set to "PRODUCTION" by default. | `PRODUCTION` |
 | `telemetry.telemetry_domain_name` | Domain name of telemetry service. If left empty, it will be set to "unspecified" by default. |  |
 | `telemetry.telemetry_site_id` | Site ID of telemetry service. If left empty, it will be set to "unspecified" by default. |  |
 | `telemetry.telemetry_chargeback_id` | Chargeback ID of telemetry service. If left empty, it will be set to "unspecified" by default. |  |
 | `telemetry.telemetry_proxy_url` | Required if customer is using a proxy to channel communications from installation to segment. |  |
 | `telemetry.telemetry_proxy_username` | The proxy username. Required if the customer is using a secured proxy. |  |
 | `telemetry.telemetry_proxy_password` | The proxy password. Required if the customer is using a secured proxy. |  |
+
+### Certificates
+| Key | Description | Default |
+| --- | ----------- | ------- |
 | `secrets.apimSslKeyPass` | APIM SSL key password. This should be changed if you are using your own key. | `certpass` |
 | `secrets.datalakeKeyPass` | Datalake key password. This should be changed if you are using your own key. | `certpass` |
 | `secrets.dispatcherSslKeyPass` | Dispatcher SSL key password. This should be changed if you are using your own key. | `certpass` |
 | `secrets.dssgKeyPass` | DSSG key password. This should be changed if you are using your own key. | `certpass` |
 | `secrets.pssgSslKeyPass` | PSSG SSL key password. This should be changed if you are using your own key. | `certpass` |
 | `secrets.tpsKeyPass` | TPS key password. This should be changed if you are using your own key. | `certpass` |
+
+### Hard disk size
+| Key | Description | Default |
+| --- | ----------- | ------- |
 | `persistence.storage.name` | Persistence storage name | `standard` |
 | `persistence.storage.historical` | Persistence storage volume for Historical | `100Gi` |
 | `persistence.storage.minio` | Persistence storage volume for Minio | `200Gi` |
