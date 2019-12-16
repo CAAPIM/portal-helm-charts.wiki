@@ -142,8 +142,9 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 | Key | Description | Default |
 | --- | ----------- | ------- |
 | `user.setupDemoDatabase` | True to use provided PostgreSQL container database, false to edit subsequent database values to external database | `true` |
-| `user.databaseHost` |  | `portaldb` |
-| `user.databaseType` | mysql | `mysql` |
+| `user.databaseHost` | Database hostname | `portaldb` |
+| `user.databasePort` | Database port number | |
+| `user.databaseType` | `mysql` or `postgres` | `mysql` |
 | `user.databaseUsername` | Database user | `admin` |
 | `user.databasePassword` | Database password | `7layer` |
 
