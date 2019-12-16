@@ -13,6 +13,8 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 * [Platform selectors](#platform-selectors)
 * [Container deployment configurations](#container-deployment-configurations) 
 * [Application configurations](#application-configurations)
+* [Database parameters](#database-parameters)
+* [SMTP parameters](#smtp-parameters)
 * [Telemetry](#telemetry)
 * [Certificates](#certificates)
 * [Hard disk size](#hard-disk-size)
@@ -133,19 +135,27 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 | `user.analyticsEnabled` | Set to true for enabling analytics | `true` |
 | `user.ssoDebug` |  | `false` |
 | `user.enrollNotificationEmail` | Email to send for enrolment | `noreply@mail.example.com` |
+| `user.hostnameWhitelist` |  |  |
+| `user.defaultTenantId` | **Important!** Do not change the default tenant ID unless you have been using a different tenant ID in your previous install/deployment. See [Configure Your DNS Server](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-your-dns-server.html) for tenant ID character limitations.  | `apim` |
+
+### Database parameters
+| Key | Description | Default |
+| --- | ----------- | ------- |
 | `user.setupDemoDatabase` | True to use provided PostgreSQL container database, false to edit subsequent database values to external database | `true` |
 | `user.databaseHost` |  | `portaldb` |
 | `user.databaseType` | mysql | `mysql` |
 | `user.databaseUsername` | Database user | `admin` |
 | `user.databasePassword` | Database password | `7layer` |
+
+### SMTP parameters
+| Key | Description | Default |
+| --- | ----------- | ------- |
 | `user.setupInternalSMTP` | True to use provided SMTP container, false to use external SMTP (requires subsequent SMTP credentials (smtpHost & smtpPassword) to external smtp | `false` |
 | `user.smtpHost` | SMTP host | `notinstalled` |
 | `user.smtpPassword` | SMTP password | `notinstalled` |
 | `user.smtpPort` | SMTP port | `notinstalled` |
 | `user.smtpRequireSSL` | True if SMTP require SSL, otherwise false | `false` |
 | `user.smtpUsername` | SMTP user | `notinstalled` |
-| `user.hostnameWhitelist` |  |  |
-| `user.defaultTenantId` | **Important!** Do not change the default tenant ID unless you have been using a different tenant ID in your previous install/deployment. See [Configure Your DNS Server](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-your-dns-server.html) for tenant ID character limitations.  | `apim` |
 
 ### Telemetry
 | Key | Description | Default |
