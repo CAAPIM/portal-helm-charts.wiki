@@ -3,3 +3,5 @@
 ## Add bintray credentials
 
 ## Change domain
+
+## Configure external smtp server
