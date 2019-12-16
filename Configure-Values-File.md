@@ -120,12 +120,12 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 | `user.databaseType` | mysql | `mysql` |
 | `user.databaseUsername` | Database user | `admin` |
 | `user.databasePassword` | Database password | `7layer` |
-| `user.setupInternalSMTP` | True to use provided SMTP container, false to use external SMTP (requires subsequent SMTP credentials (smtpHost & smtpPassword) to external smtp | `true` |
-| `user.smtpHost` | SMTP host | `smtp` |
-| `user.smtpPassword` | SMTP password | `supersecret` |
-| `user.smtpPort` | SMTP port | `25` |
-| `user.smtpRequireSSL` | True if SMTP require SSL, otherwise false | `true` |
-| `user.smtpUsername` | SMTP user | `superuser` |
+| `user.setupInternalSMTP` | True to use provided SMTP container, false to use external SMTP (requires subsequent SMTP credentials (smtpHost & smtpPassword) to external smtp | `false` |
+| `user.smtpHost` | SMTP host | `notinstalled` |
+| `user.smtpPassword` | SMTP password | `notinstalled` |
+| `user.smtpPort` | SMTP port | `notinstalled` |
+| `user.smtpRequireSSL` | True if SMTP require SSL, otherwise false | `false` |
+| `user.smtpUsername` | SMTP user | `notinstalled` |
 | `user.hostnameWhitelist` |  |  |
 | `user.defaultTenantId` | **Important!** Do not change the default tenant ID unless you have been using a different tenant ID in your previous install/deployment. See [Configure Your DNS Server](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-your-dns-server.html) for tenant ID character limitations.  | `apim` |
 | `telemetry.telemetry_pla_enabled` | For PLA customers: Set to true to turn on telemetry service as per your agreement, otherwise false. **Tip:** For more information on telemetry, see [Licensing and Telemetry](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/introduction-ca-api-developer-portal/licensing-and-telemetry.html) and [Configure Telemetry](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/install-and-configure-api-portal/configure-telemetry.html). | `false` |
