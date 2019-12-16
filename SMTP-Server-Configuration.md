@@ -4,6 +4,7 @@
 An optional SMTP server can be deployed adjacent to the API Portal.
 This is a Postfix email server that requires port 25 to be open. This is generally closed by public cloud provider such as Google Compute Platform. If you are deployed to the public cloud, we advise you to use your public cloud provider's email service.
 To deploy the internal SMTP server, set the values.yaml:
+
 | Key | Description | Default |
 | --- | ----------- | ------- |
 | `user.setupInternalSMTP` | True to use provided SMTP container, false to use external SMTP (requires subsequent SMTP credentials (smtpHost & smtpPassword) to external smtp | `true` |
