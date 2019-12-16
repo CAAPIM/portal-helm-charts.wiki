@@ -1,0 +1,2 @@
+External Database Configurations
+External SMTP Configuration
