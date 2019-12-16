@@ -6,7 +6,7 @@ Prior to deploying the Helm chart, ensure you fulfill the following [client](#cl
 * Clone or fork this repository.
 * Have [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/) installed.
 * Have [Helm client](https://helm.sh/docs/install/) (2.14) installed.
-* Download the **docker-secret.yaml** file from the CA Support Download site and place them in the `portal-helm-charts/templates/` directory. This will provide read credentials to apim-portal.packages.ca.com
+* Download the **docker-secret.yaml** file from the CA Support Download site and place it in the `portal-helm-charts/templates/` directory. This will provide read credentials to apim-portal.packages.ca.com
 
 ## Platform Requirements
 * In order to use the Portal Helm chart, you should have a Kubernetes platform readily available, with Tiller (>= 2.8.0) installed.
