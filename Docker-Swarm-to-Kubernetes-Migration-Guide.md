@@ -1,20 +1,16 @@
-Follow these steps to migrate your existing Docker Swarm configurations into **values.yaml**. If you do not have existing Docker Swarm configurations, go back to [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File).
+Follow these steps to migrate your existing Docker Swarm configurations to Kubernetes.
 
-* [Migration Prerequisites](#migration-prerequisites)
-* [Migrating Portal Configurations](#migrating-portal-configurations)
-* [Migration Instructions](#migration-instructions)
-
-> **Note:** Disclaimer: This procedure was tested to migrate configurations from a Portal 4.3.2 Docker Swarm environment to a Portal 4.4 Kubernetes environment.
+> **Disclaimer:** This procedure was tested to migrate configurations from a Portal 4.3.2 Docker Swarm environment to a Portal 4.4 Kubernetes environment.
 
 ## Migration Prerequisites
-In order to perform the migration, you'll need to fulfill all [Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment-Prerequisites) as well as have an existing Docker Swarm environment with:
+In addition to fulfilling all [Portal on Kubernetes Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Prerequisites), you also need to have an existing Docker Swarm environment with:
 * An existing external database
 * An existing 4.3.2 Portal stack running on Docker Swarm
 * An existing external Jarvis analytics server
-* An existing Gateway License
+* An existing Gateway license
 
-## Migrating Portal Configurations
-Follow [this mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Configurations-Mapping) to translate your Docker Swarm parameters into **values.yaml**.
+## Translate portal.conf to values.yaml
+Portal Helm charts use values.yaml, which is comparable to portal.conf in Docker Swarm. Follow [this mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Configurations-Mapping) to translate your Docker Swarm parameters into values.yaml.
 
 ## Migration Instructions
 These instructions require you to configure **values.yaml**, add files to `/files`, and migrate your Jarvis analytics data to Druid.
