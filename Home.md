@@ -26,10 +26,5 @@ These Kubernetes form factors have been tested and are officially supported:
 The following is a recommended workflow for installing API Portal in a Kubernetes cluster:
 
 ![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/dita/ca-enterprise-software/layer7-api-management/api-developer-portal/apip44/topics/helmworkflow.png)
-* [Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment-Prerequisites)
-* [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
-* [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
-* [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/Deploy-Helm-Chart)
-* [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
 
 > **Start here:** [Platform Requirements and Backing Services](https://github.com/CAAPIM/portal-helm-charts/wiki/Platform-Requirements-and-Backing-Services)
