@@ -2,7 +2,7 @@
 * Instruction Guides
   * [Portal on Kubernetes Setup Guide](https://github.com/CAAPIM/APIM-Gateway-Developer-Tools/wiki/ephemeral-gateway-setup-g)
 * Reference
-  * [Portal on Kubernetes Reference Architecture](https://github.com/CAAPIM/APIM-Gateway-Developer-Tools/wiki/Ephemeral-Gateway-Reference-Architecture)
+  * [Portal on Kubernetes Reference Architecture](https://github.com/CAAPIM/portal-helm-charts/wiki/Portal-on-Kubernetes-Reference-Architecture)
 
 # Introduction
 Welcome to the API Portal Helm Charts Wiki!
