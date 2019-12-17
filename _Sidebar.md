@@ -9,6 +9,6 @@
 * [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/deploy-helm-chart)
 * [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
 * References
-   * [Appendix: Prepare Ingress on GKE](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Prepare-Ingress-on-GKE)
+   * [Appendix: Kubernetes Ingress Reference Implementation](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Kubernetes-Ingress-Reference-Implementation)
    * [Appendix: Migrate from Docker Swarm](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Migrate-Configurations-from-Docker-Swarm)
    * [Appendix: Configurations Mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Configurations-Mapping)
