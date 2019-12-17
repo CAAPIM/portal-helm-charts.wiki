@@ -6,7 +6,7 @@ Go to the [Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Prer
 
 ## Step-by-Step Guide for Installing API Portal on Kubernetes
 In order to successfully install API Portal, we **strongly** recommend that you follow the sequence of steps as outlined. 
-1. [Configure License and Certificates](https://github.com/CAAPIM/ephemeral-gateway-skeleton-repo) and set up the Gateway skeleton repository using the configuration instructions [here](https://github.com/CAAPIM/gateway-developer-skeleton-repo/wiki/Configure-Gateway-Skeleton-Repo).
+1. [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates).
 
 1. [Configure Values File](https://github.com/CAAPIM/gateway-helm-charts) to configure Helm Charts and other CI/CD components with the instructions [here](https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions)
 
