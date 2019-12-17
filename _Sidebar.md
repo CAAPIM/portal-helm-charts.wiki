@@ -1,5 +1,5 @@
 * [Home](https://github.com/CAAPIM/portal-helm-charts/wiki)
-* [Platform Requirements and Backing Services](https://github.com/CAAPIM/portal-helm-charts/wiki/Platform-Requirements-and-Backing-Services)
+* [Platform Requirements and Backing Services](https://github.com/CAAPIM/portal-helm-charts/wiki/Portal-on-Kubernetes-Setup-Guide)
 * [Client Setup](https://github.com/CAAPIM/portal-helm-charts/wiki/Client-Setup)
 * [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
 * [Configure Deployment](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
