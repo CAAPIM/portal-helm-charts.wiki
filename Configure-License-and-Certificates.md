@@ -49,7 +49,7 @@ The following table indicates the file format of the certificates ingested by AP
 | pssg-ssl.p12 | PKCS12 encrypted | apim/ingress, pssg | Yes |  server-side certificate |
 | smtp-internal.crt | PEM | smtp | | server-side certificate |
 | smtp-internal.key | PEM | smtp | | server-side key |
-| smtp-internal.pem | PEM | smtp | | CA signing certificate |
+| smtp-internal-ca.pem | PEM | smtp | | CA signing certificate |
 | tps.crt | PEM | tenant-provisioner | |  server-side certificate |
 | tps.key | RSA key | tenant-provisioner | |  server-side key |
 
