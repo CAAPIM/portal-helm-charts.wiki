@@ -1,6 +1,3 @@
-* [External Database Configurations]
-* [External SMTP Configuration]
-
 ## Platform Requirements
 * In order to use the Portal Helm chart, you should have a Kubernetes platform readily available, with Tiller (>= 2.8.0) installed.
 
