@@ -2,15 +2,15 @@
 Follow this setup guide to install API Portal on your existing Kubernetes cluster.
 
 ## Prerequisites
-Go to the [Prerequisites](https://xxx) Wiki page for instructions on installing and setting up all platform, client, network, and migration prerequisites.
+Go to the [Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Prerequisites) page for instructions on installing and setting up all platform, client, network, and migration prerequisites.
 
 ## Step-by-Step Guide for Installing API Portal on Kubernetes
 In order to successfully install API Portal, we **strongly** recommend that you follow the sequence of steps as outlined. 
-1. Fork [ephemeral-gateway-skeleton-repo](https://github.com/CAAPIM/ephemeral-gateway-skeleton-repo) and set up the Gateway skeleton repository using the configuration instructions [here](https://github.com/CAAPIM/gateway-developer-skeleton-repo/wiki/Configure-Gateway-Skeleton-Repo).
+1. [Configure License and Certificates](https://github.com/CAAPIM/ephemeral-gateway-skeleton-repo) and set up the Gateway skeleton repository using the configuration instructions [here](https://github.com/CAAPIM/gateway-developer-skeleton-repo/wiki/Configure-Gateway-Skeleton-Repo).
 
-1. Fork [Gateway Helm Charts](https://github.com/CAAPIM/gateway-helm-charts) to configure Helm Charts and other CI/CD components with the instructions [here](https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions)
+1. [Configure Values File](https://github.com/CAAPIM/gateway-helm-charts) to configure Helm Charts and other CI/CD components with the instructions [here](https://github.com/CAAPIM/gateway-helm-charts/wiki/Install-Instructions)
 
-1. Fork [Example Environment Configuration Repo](https://github.com/CAAPIM/example-environment-configuration-repo) and follow the instructions to configure WeaveWorks' Flux using the information [here](https://github.com/CAAPIM/example-environment-configuration-repo/wiki/Install-Instructions).
+1. [Deploy Portal Helm Charts](https://github.com/CAAPIM/example-environment-configuration-repo) and follow the instructions to configure WeaveWorks' Flux using the information [here](https://github.com/CAAPIM/example-environment-configuration-repo/wiki/Install-Instructions).
 
 ## Additional Information
 
