@@ -1,10 +1,10 @@
 * [Home](https://github.com/CAAPIM/portal-helm-charts/wiki)
-* [Client Setup](https://github.com/CAAPIM/portal-helm-charts/wiki/Client-Setup)
 * [Platform Requirements and Backing Services](https://github.com/CAAPIM/portal-helm-charts/wiki/Platform-Requirements-and-Backing-Services)
+* [Client Setup](https://github.com/CAAPIM/portal-helm-charts/wiki/Client-Setup)
+* [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
+* [Configure Deployment](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
    * [Database](https://github.com/CAAPIM/portal-helm-charts/wiki/Database-Configuration)
    * [SMTP Server](https://github.com/CAAPIM/portal-helm-charts/wiki/SMTP-Server-Configuration)
-* [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
-* [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
 * [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/deploy-helm-chart)
 * [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
 * References
