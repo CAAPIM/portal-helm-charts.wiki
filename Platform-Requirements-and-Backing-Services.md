@@ -16,3 +16,5 @@ For production environment, you will also need:
 * DNS servers set up. See the resolvable hostnames listed in [Configure Your DNS Server](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-your-dns-server.html).
 * An external MySQL database. See [Configure an External Database](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-an-external-database.html).
 * (Optional for offline installation) A private docker registry, if not pulling image from the default APIM bintray.
+
+> **Next step:** [Client Setup](https://github.com/CAAPIM/portal-helm-charts/wiki/Client-Setup)
