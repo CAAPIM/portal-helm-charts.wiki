@@ -32,4 +32,4 @@ The following is a recommended workflow for installing API Portal in a Kubernete
 * [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/Deploy-Helm-Chart)
 * [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
 
-> **Start here:** [Deployment Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment-Prerequisites)
+> **Start here:** [Platform Requirements and Backing Services](https://github.com/CAAPIM/portal-helm-charts/wiki/Platform-Requirements-and-Backing-Services)
