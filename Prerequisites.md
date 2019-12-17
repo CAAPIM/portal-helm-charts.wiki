@@ -2,10 +2,10 @@ This section lists the prerequisites for installing API Portal in an existing Ku
 
 ## Platform Requirements
 * In order to use the Portal Helm chart, you should have a Kubernetes platform readily available, with Tiller (>= 2.8.0) installed.
-   > Note: Helm client and Tiller versions need to be compatible
+   > **Note:** Helm client and Tiller versions need to be compatible.
 * A Gateway license file.
 * An Ingress controller readily available.
-   > If you have not set up an Ingress controller, see [Kubernetes Ingress Reference Implementation](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Kubernetes-Ingress-Reference-Implementation).
+   > If you have not set up an Ingress controller, see [Kubernetes Ingress Reference Implementation](https://github.com/CAAPIM/portal-helm-charts/wiki/Kubernetes-Ingress-Reference-Implementation).
 * 32GB memory
 * (Optional) Adjust hard disk size to organizational needs - contact CA/Broadcom support for calculator.
 * If firewall is enabled, open these ports on the cluster nodes: 8443, 9443.
