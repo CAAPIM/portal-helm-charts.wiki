@@ -1,5 +1,5 @@
 # Hostnames
-Different sets of hostnames will need to be registered to a DNS service depending on whether  `user.LegacyHostnames` set to `true` in `values.yaml`.
+Different sets of hostnames will need to be registered to a DNS service, pointing to the OpenShift/Kubernetes ingress IP, depending on whether  `user.LegacyHostnames` set to `true` in `values.yaml`. Organizations that have migrated their API Portal from a Docker Swarm based deployment will need to utilize legacy hostnames to ensure continuity of business.
 
 | Endpoint | Hostname | Legacy Hostname |
 | -------- | -------- | --------------- |
