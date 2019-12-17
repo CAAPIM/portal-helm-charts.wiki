@@ -2,7 +2,7 @@
 * [Platform Requirements and Backing Services](https://github.com/CAAPIM/portal-helm-charts/wiki/Platform-Requirements-and-Backing-Services)
 * [Client Setup](https://github.com/CAAPIM/portal-helm-charts/wiki/Client-Setup)
 * [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
-* [Configure Deployment Settings](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
+* [Configure Deployment](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
    * [Database](https://github.com/CAAPIM/portal-helm-charts/wiki/Database-Configuration)
    * [SMTP Server](https://github.com/CAAPIM/portal-helm-charts/wiki/SMTP-Server-Configuration)
    * [DNS](https://github.com/CAAPIM/portal-helm-charts/wiki/DNS-Configuration)
