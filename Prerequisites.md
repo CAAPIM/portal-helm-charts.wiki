@@ -24,5 +24,5 @@ This section lists the prerequisites for installing API Portal in an existing Ku
 
 ## Migration Requirements
 If you are upgrading or migrating from an existing Docker Swarm environment, ensure you have migrated:
-* Your existing API Portal configurations. See [Migrate from Docker Swarm](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Migrate-Configurations-from-Docker-Swarm).
+* Your existing API Portal configurations. See [Swarm to Kubernetes Migration Guide](https://github.com/CAAPIM/portal-helm-charts/wiki/swarm-to-kubernetes-migration-guide).
 * Your internal or external Jarvis data. See [Migrate Jarvis Data](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/post-installation-tasks/migrate-jarvis-data.html).
