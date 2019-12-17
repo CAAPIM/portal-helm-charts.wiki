@@ -10,17 +10,17 @@ This section lists the prerequisites for installing API Portal in an existing Ku
 * (Optional) Adjust hard disk size to organizational needs - contact CA/Broadcom support for calculator.
 * If firewall is enabled, open these ports on the cluster nodes: 8443, 9443.
 
-## Infrastructure Requirements
-* External tenant domain Ingress certificates. See [Create and Sign Certificates for Production](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/create-and-sign-certificates-for-production.html).
-* DNS servers set up. See the resolvable hostnames listed in [Configure Your DNS Server](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-your-dns-server.html).
-* An external MySQL database. See [Configure an External Database](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-an-external-database.html).
-* (Optional for offline installation) A private docker registry, if not pulling image from the default APIM bintray.
-
 ## Client Requirements
 * Clone or fork this repository.
 * Have [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/) installed.
 * Have [Helm client](https://helm.sh/docs/install/) (2.14) installed.
 * Download the **docker-secret.yaml** file from the CA Support Download site and place it in the `portal-helm-charts/templates/` directory. This will provide read credentials to apim-portal.packages.ca.com
+
+## Infrastructure Requirements
+* External tenant domain Ingress certificates. See [Create and Sign Certificates for Production](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/create-and-sign-certificates-for-production.html).
+* DNS servers set up. See the resolvable hostnames listed in [Configure Your DNS Server](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-your-dns-server.html).
+* An external MySQL database. See [Configure an External Database](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-an-external-database.html).
+* (Optional for offline installation) A private docker registry, if not pulling image from the default APIM bintray.
 
 ## Migration Requirements
 If you are upgrading or migrating from an existing Docker Swarm environment, ensure you have migrated:
