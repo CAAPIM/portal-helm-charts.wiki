@@ -1,7 +1,7 @@
 This section lists the prerequisites for installing API Portal in an existing Kubernetes cluster using Portal Helm charts.
 
 ## Platform Requirements
-* In order to use the Portal Helm chart, you should have a Kubernetes platform readily available, with Tiller (>= 2.8.0) installed.
+* A Kubernetes platform readily available, with Tiller (>= 2.8.0) installed.
    > **Note:** Helm client and Tiller versions need to be compatible.
 * A Gateway license file.
 * An Ingress controller readily available.
