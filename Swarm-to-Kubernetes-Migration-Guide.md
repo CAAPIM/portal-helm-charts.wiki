@@ -10,7 +10,7 @@ In addition to fulfilling all [Portal on Kubernetes Prerequisites](https://githu
 * An existing Gateway license
 
 ## Translate portal.conf to values.yaml
-Portal Helm charts use values.yaml, which is comparable to portal.conf in Docker Swarm. Follow [this mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Appendix:-Configurations-Mapping) to translate your Docker Swarm parameters into values.yaml.
+Portal Helm charts use values.yaml, which is comparable to portal.conf in Docker Swarm. Follow [this mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/migration-mapping) to translate your Docker Swarm parameters into values.yaml.
 
 ## Migration Instructions
 These instructions require you to configure **values.yaml**, add files to `/files`, and migrate your Jarvis analytics data to Druid.
