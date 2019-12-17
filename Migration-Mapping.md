@@ -1,16 +1,16 @@
 Follow this mapping to translate your Docker Swarm parameters into **values.yaml**.
 
+## License / Domain / Tenant
 | Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
 | --- | ------- | ---- | ---------- |
-**LICENSE/DOMAIN/TENANT** |
 | SSG_LICENSE | N/A | YES | The SSG_LICENSE should be provided in /files directory as License.gz. If you have a LICENSE.xml file, gzip the file: gzip <path to LICENSE.xml> > <path>/files/License.gz
 TENANT_ID TSSG_TENANT_ID APIM_GATEWAY_TENANTID PAPI_INGRESS_TENANT | user.defaultTenantId | YES | |
 PORTAL_SUBDOMAIN APIM_PORTAL_SUBDOMAIN POSTFIX_CONFIG_DOMAIN | user.domain | YES |
 PORTAL_VERSION | N/A | NO | The PORTAL_VERSION is automatically set to the Helm chart app version. |
 
+## Images / Tags
 | Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
 | --- | ------- | ---- | ---------- |
-**IMAGES / TAGS** |
 | DOCKER_REGISTRY | N/A | NO |
 | DOCKER_USERNAME | N/A | NO |
 | DOCKER_PASSWORD | N/A | NO |
@@ -40,9 +40,9 @@ TAG_DB_UPGRADE_RBAC | image.rbacUpgrade | YES | The values inside the Portal Hel
 | TAG_INGESTION_SERVER | image.ingestion | YES | The values inside the Portal Helm chart are for images, not only tags (ex. ingestion:latest)|
 | TAG_DATA_MANAGER | | YES | |
 
+## Hosts / Routes
 | Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
 | --- | ------- | ---- | ---------- |
-**HOSTS / ROUTES** |
 | CONFIG_DSSG_DATALAKE_HOST | {{ user.kubeNamespace }}-analytics.{{ user.domain }} | YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -analytics|
 | CONFIG_PSSG_ENROLL_HOST| {{ user.kubeNamespace }}-enroll.{{ user.domain }} | YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -enroll|
 | CONFIG_PSSG_SSO_HOST | {{ user.kubeNamespace }}-sso.{{ user.domain }}	| YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -sso|
@@ -50,9 +50,9 @@ TAG_DB_UPGRADE_RBAC | image.rbacUpgrade | YES | The values inside the Portal Hel
 | CONFIG_APIM_HOST APIM_GATEWAY_HOSTNAME SSG_CLUSTER_HOST TSSG_PUBLIC_HOST | {{ user.kubeNamespace }}-ssg.{{ user.domain }} | YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -ssg|
 | CONFIG_BROKER_HOST | {{ user.kubeNamespace }}-broker.{{ user.domain }} | YES | The parameters entered for user.kubeNamespace and user.domain will be appended with -broker|
 
+## Certs / Pass / Keys / p12
 | Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
 | --- | ------- | ---- | ---------- |
-**CERTS / PASS / KEYS / P12** |
 | APIM_SOLR_SSL_CERT | N/A | YES | The APIM_SOLR_SSL_CERT should be provided in /files directory as apim-solr.crt|
 | APIM_TPS_SSL_CERT | N/A | YES | The APIM_TPS_SSL_CERT should be provided in /files directory as apim-solr.crt|
 | DATALAKE_SSL_KEY | N/A | YES | The DATALAKE_SSL_KEY should be provided in /files directory as apim-datalake.p12|
@@ -75,9 +75,9 @@ TAG_DB_UPGRADE_RBAC | image.rbacUpgrade | YES | The values inside the Portal Hel
 | POSTFIX_KEY | N/A | YES | The POSTFIX_KEY should be provided in /files directory as smtp-internal.key|
 | POSTFIX_PEM | N/A | YES | The POSTFIX_PEM should be provided in /files directory as smtp-internal.pem|
 
+## Database / OTK
 | Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
 | --- | ------- | ---- | ---------- |
-**DATABASE /OTK** |
 | DATABASE_TYPE | user.databaseType | YES |
 | DATABASE_HOST RBAC_DATABASE_HOST SEARCH_DATABASE_HOST ENTERPRISE_DATABASE_HOST | user.databaseHost | YES|
 | DATABASE_NAME SEARCH_DATABASE_NAME ENTERPRISE_DATABASE_NAME | {{ user.kubeNamespace }}_portal | YES | The parameter entered for user.kubeNamespace will be appended with _portal|
@@ -88,22 +88,22 @@ TAG_DB_UPGRADE_RBAC | image.rbacUpgrade | YES | The values inside the Portal Hel
 | RBAC_DATABASE_NAME | {{ user.kubeNamespace }}_rbac | YES | The parameter entered for user.kubeNamespace will be appended with _rbac|
 | DATABASE_NAME (for tenant provisioning) | {{ user.kubeNamespace }}_tenant_provisioning | YES | The parameter entered for user.kubeNamespace will be appended with _tenant_provisioning|
 
-| Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
-| --- | ------- | ---- | ---------- |
-**ANALYTICS /SSO** |		
+## Analytics / SSO
+| Docker Swarm Value | Helm Chart Value | Configurable? |
+| --- | ------- | ---- | 	
 | ANALYTICS_ENABLED | user.analyticsEnabled | YES |
 | CASSO_DEBUG_ENABLED | user.ssoDebug | YES |
-		  	
-| Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
-| --- | ------- | ---- | ---------- |
-**MINIO** |  	
+
+## Minio  	
+| Docker Swarm Value | Helm Chart Value | Configurable? | 
+| --- | ------- | ---- | 	
 | MINIO_URL | minio.config.minioUrl | YES | 
 | MINIO_ACCESS_KEY | minio.config.minioAccessKey | YES |
 | MINIO_SECRET_KEY | minio.config.minioSecretKey | YES |
 
-| Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
-| --- | ------- | ---- | ---------- |
-**RABITMQ VALUES** |
+## RabbitMQ
+| Docker Swarm Value | Helm Chart Value | Configurable? | 
+| --- | ------- | ---- |
 | RABBITMQ_USER | rabbitmq.config.username | YES |
 | RABBITMQ_PASSWORD | rabbitmq.config.password | YES |
 | RABBITMQ_PORT | rabbitmq.config.port | YES |
@@ -112,10 +112,10 @@ TAG_DB_UPGRADE_RBAC | image.rbacUpgrade | YES | The values inside the Portal Hel
 | RABBITMQ_DEFAULT_PASS | rabbitmq.config.rmq_default_password | YES |
 | COOKIE | rabbitmq.config.cookie | YES |
 | RABBITMQ_ERLANG_COOKIE | rabbitmq.config.rmq_erlang_cookie | YES |
-  	  	  	  	  	
-| Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
-| --- | ------- | ---- | ---------- |
-**MAIL CONFIG /SMTP /POSTFIX** |  
+  	 
+## Mail Config / SMTP / Postfix 	  	  	  	
+| Docker Swarm Value | Helm Chart Value | Configurable? | 
+| --- | ------- | ---- | 
 | CONFIG_MAIL_SMTP_HOST POSTFIX_CONFIG_HOSTNAME | user.smtpHost | YES |
 | CONFIG_MAIL_SMTP_PORT | user.smtpPort | YES |
 | CONFIG_MAIL_SMTP_PASSWORD POSTFIX_USER_PASSWORD | user.smtpPassword | YES |
