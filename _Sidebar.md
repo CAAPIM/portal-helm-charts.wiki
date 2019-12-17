@@ -5,6 +5,7 @@
 * [Configure Deployment](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
    * [Database](https://github.com/CAAPIM/portal-helm-charts/wiki/Database-Configuration)
    * [SMTP Server](https://github.com/CAAPIM/portal-helm-charts/wiki/SMTP-Server-Configuration)
+   * [DNS](https://github.com/CAAPIM/portal-helm-charts/wiki/DNS-Configuration)
 * [Deploy Helm Chart](https://github.com/CAAPIM/portal-helm-charts/wiki/deploy-helm-chart)
 * [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
 * References
