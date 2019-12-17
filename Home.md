@@ -1,6 +1,6 @@
 #### What's In this Wiki
 * Instruction Guides
-  * [https://github.com/CAAPIM/portal-helm-charts/wiki/Portal-on-Kubernetes-Setup-Guide)
+  * [Portal on Kubernetes Setup Guide](https://github.com/CAAPIM/portal-helm-charts/wiki/Portal-on-Kubernetes-Setup-Guide)
 * Reference
   * [Portal on Kubernetes Reference Architecture](https://github.com/CAAPIM/portal-helm-charts/wiki/Portal-on-Kubernetes-Reference-Architecture)
 
