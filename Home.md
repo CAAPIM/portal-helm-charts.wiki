@@ -7,7 +7,7 @@
   * [DNS Configuration](https://github.com/CAAPIM/portal-helm-charts/wiki/DNS-Configuration)
   * [Database Configuration](https://github.com/CAAPIM/portal-helm-charts/wiki/Database-Configuration)
   * [SMTP Server Configuration](https://github.com/CAAPIM/portal-helm-charts/wiki/SMTP-Server-Configuration)
-  * [Migration Mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Portal-on-Kubernetes-Reference-Architecture)
+  * [Migration Mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/migration-mapping)
   * [Ingress Reference Implementation](https://github.com/CAAPIM/portal-helm-charts/wiki/Kubernetes-Ingress-Reference-Implementation)
 
 # Introduction
