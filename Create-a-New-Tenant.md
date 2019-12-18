@@ -1,4 +1,4 @@
-This section describes how to create a API Portal tenant in a Kubernetes cluster through Google Kubernetes Engine (GKE) or OpenShift Origins (OKD).
+This section describes how to create an API Portal tenant in a Kubernetes cluster.
 
 To create a tenant record:
 * [Create and Generate JSON Payload](#create-and-generate-json-payload)
@@ -86,5 +86,3 @@ Create an OpenShift route to expose the newly created tenant to Dispatcher port 
  
 ## Log In to New Tenant
 Log in to Portal using the newly created tenant. Default username is **admin** and password is **7layer**.
-   
-> **Last but not least:** Enroll an API Gateway. Instructions can be found at [Enroll a CA API Gateway](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/post-installation-tasks/enroll-a-ca-api-gateway.html) in the Broadcom TechDocs.
