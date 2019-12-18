@@ -2,12 +2,12 @@ In this section, learn about configuring API Portal's Gateway license and genera
 
 * [Set Up Portal Gateway License](#set-up-portal-gateway-license)
 * [Generate Self-Signed Certificates](#generate-self-signed-certificates)
-* [Replacing Certificates](#replacing-certificates)
+* [Replace Certificates for Production](#replacing-certificates)
 
 ## Set Up Portal Gateway License
 To set up API Portal's Gateway license:
 1. Navigate to `/files`.
-2. Place your Gateway **License.gz** file in the directory. If you have a **license.xml** file, first zip the file by issuing the following command:
+2. Place your Gateway **License.gz** file in the directory. If you have a **license.xml** file, first zip the file using the following command:
    ~~~~
    gzip < license.xml > License.gz
    ~~~~
@@ -16,9 +16,10 @@ To set up API Portal's Gateway license:
 Use the **create_self_signed_certs.sh** script located in `/scripts` to generate all non-public facing self-signed certs in a specified location.
 
 > Usage notes:
-> The subdomain value provided should be identical to user.domain in the values.yaml file. This generates an SSL wildcard certificate in the form of *.<user.domain> for the Dispatcher container.
 
-> For Mac clients: Ensure that you have the v3_ca extension defined in `/etc/ssl/openssl.cnf` for certificate generation:
+  > The subdomain value provided should be identical to user.domain in the values.yaml file. This generates an SSL wildcard certificate in the form of *.<user.domain> for the Dispatcher container.
+
+  > For Mac clients: Ensure that you have the v3_ca extension defined in `/etc/ssl/openssl.cnf` for certificate generation:
    ```
    [ v3_ca ]
    basicConstraints = critical,CA:TRUE
@@ -55,9 +56,9 @@ The following table indicates the file format of the certificates ingested by AP
 
 Certificates with "-ssl" suffix are public facing and should be CA-signed for production systems.
 
-## Replacing Certificates
+## Replace Certificates for Production
 To replace self-signed certificates with production certificates:
-1. Ensure that you have prepared all the certificates needed for production. See Create and Sign Certificates for Production.
+1. Ensure that you have prepared all the certificates needed for production. See [Create and Sign Certificates for Production](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/create-and-sign-certificates-for-production.html) ![image](https://img.icons8.com/small/1x/external-link.png).
 2. Overwrite the default certificate files.
-(Optional) If the import password and PEM passphrase has changed, update `values.yaml`.
+    > (Optional) If the import password and PEM passphrase has changed, update **values.yaml**.
 3. Re-deploy the application.
