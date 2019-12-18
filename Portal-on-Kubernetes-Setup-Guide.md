@@ -1,11 +1,11 @@
 ## Objectives
-Follow this setup guide to install API Portal on your existing Kubernetes cluster.
+Follow this setup guide to install API Portal on your existing Kubernetes cluster, followed by setting up a tenant and enrolling a Gateway.
 
 ## Prerequisites
 Go to the [Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Prerequisites) page for instructions on installing and setting up all platform, client, infrastructure, and migration prerequisites.
 
 ## Step-by-Step Guide for Installing API Portal on Kubernetes
-In order to successfully install API Portal, we recommend that you follow the sequence of steps as outlined.
+In order to successfully install API Portal, we recommend that you follow the sequence of steps as outlined:
 1. [Configure License and Certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates)
 2. [Configure Values File](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File)
 3. [Deploy Portal Helm Charts](https://github.com/CAAPIM/portal-helm-charts/wiki/Deploy-Portal-Helm-Charts)
@@ -14,8 +14,8 @@ In order to successfully install API Portal, we recommend that you follow the se
 
 ## Additional Information
 The following steps are optional depending on your setup:
-* [Migrate from Docker Swarm](): If you would like to import your existing configurations
-* [Migrate Jarvis Data]() ![image](https://img.icons8.com/small/1x/external-link.png): If you would like to import your internal or external Jarvis data into Druid
+* [Migrate from Docker Swarm](): If you would like to import your existing configurations from Swarm to Kubernetes.
+* [Migrate Jarvis Data]() ![image](https://img.icons8.com/small/1x/external-link.png): If you would like to import your internal or external Jarvis server data into the new Druid analytics solution.
 
 
 ## Troubleshooting
