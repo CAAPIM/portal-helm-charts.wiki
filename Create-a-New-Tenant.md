@@ -1,6 +1,6 @@
 This section describes how to create an API Portal tenant in a Kubernetes cluster.
 
-To create a tenant record:
+Follow these steps:
 * [Create and Generate JSON Payload](#create-and-generate-json-payload)
 * [Post Payload to Tenant Creation API](#post-payload-to-tenant-creation-api)
 * [Route New Hostname](#route-new-hostname)
