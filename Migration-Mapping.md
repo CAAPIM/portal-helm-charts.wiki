@@ -1,5 +1,7 @@
 Follow this mapping to translate your Docker Swarm parameters into **values.yaml**.
 
+Complete migration instructions are available [here](https://github.com/CAAPIM/portal-helm-charts/wiki/Swarm-to-Kubernetes-Migration-Guide).
+
 ## License / Domain / Tenant
 | Docker Swarm Value | Helm Chart Value | Configurable? | Notes |
 | --- | ------- | ---- | ---------- |
