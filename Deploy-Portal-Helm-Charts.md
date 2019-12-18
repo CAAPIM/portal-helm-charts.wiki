@@ -6,7 +6,7 @@ This topic describes the deployment of the Portal Helm chart.
 [set up your licenses and certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates); and
 [configured your values file](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File).
 
-To deploy Portal Helm chart:
+To deploy Portal Helm charts:
 1. From the top level of this repository, run: 
 
         helm install . 
