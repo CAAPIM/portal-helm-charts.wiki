@@ -5,6 +5,9 @@
 * Reference
   * [Portal on Kubernetes Reference Architecture](https://github.com/CAAPIM/portal-helm-charts/wiki/Portal-on-Kubernetes-Reference-Architecture)
   * [Migration Mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/Portal-on-Kubernetes-Reference-Architecture)
+  * [DNS Configuration]()
+  * [Database Configuration]()
+  * [SMTP Configuration]()
 
 # Introduction
 Welcome to the API Portal Helm Charts Wiki!
