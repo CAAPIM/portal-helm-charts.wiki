@@ -3,31 +3,30 @@ This section describes configurable parameters in the **values.yaml** file and c
 * [Values File Parameters](#values-file-parameters)
 * [Pulling the Latest Portal Images](#pulling-the-latest-portal-images)
 
-> **Note:**
-Important! Are you migrating from a Docker Swarm environment?
-You can migrate your existing Docker Swarm configurations by following [these instructions](https://github.com/CAAPIM/portal-helm-charts/wiki/appendix:-migrate-from-docker-swarm).
+> **Important!** Are you migrating from a Docker Swarm environment?
+You can migrate your existing Docker Swarm configurations by following the [Swarm to Kubernetes Migration Guide](https://github.com/CAAPIM/portal-helm-charts/wiki/swarm-to-kubernetes-migration-guide).
 
 ## Values File Parameters
 The **values.yaml** file contains the default values for the Portal Helm chart. These values may be overridden by users during Helm install or upgrade. They fall into several categories:
 
-* [Platform selectors](#platform-selectors)
-* [Container deployment configurations](#container-deployment-configurations) 
-* [Application configurations](#application-configurations)
-* [Database parameters](#database-parameters)
-* [SMTP parameters](#smtp-parameters)
+* [Platform Selectors](#platform-selectors)
+* [Container Deployment Configurations](#container-deployment-configurations) 
+* [Application Configurations](#application-configurations)
+* [Database Parameters](#database-parameters)
+* [SMTP Parameters](#smtp-parameters)
 * [Telemetry](#telemetry)
 * [Certificates](#certificates)
-* [Hard disk size](#hard-disk-size)
+* [Hard Disk Size](#hard-disk-size)
 
-### Platform selectors
-> Note: Default configuration is set to deploy to OpenShift
+### Platform Delectors
+> **Note:** Default configuration is set to deploy to OpenShift.
 
 | Key | Description | Default |
 | --- | ----------- | ------- |
-| `ingress.enabled` | Enable usage of Ingress on GKE. See Deployment on GKE. | `false` |
+| `ingress.enabled` | Enable usage of Ingress on GKE. | `false` |
 | `route.enabled` | Enable deployment of OpenShift routes | `true` |
 
-### Container deployment configurations
+### Container Deployment Configurations
 | Key | Description | Default |
 | --- | ----------- | ------- |
 | `analytics.replicaCount` | Number of analytics deployment | `1` |
@@ -124,7 +123,7 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 | `image.rbacUpgrade` | Analytics image, per Portal version | `db-upgrade-rbac:<latest>` |
 | `image.upgradeVerify` | Upgrade verification image | `broadcomapim/upgrade-verify:<latest>` |
 
-### Application configuration
+### Application Configuration
 | Key | Description | Default |
 | --- | ----------- | ------- |
 | `user.kubeNamespace` | Kubernetes namespace | `dev-portal` |
@@ -136,9 +135,9 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 | `user.ssoDebug` |  | `false` |
 | `user.enrollNotificationEmail` | Email to send for enrolment | `noreply@mail.example.com` |
 | `user.hostnameWhitelist` |  |  |
-| `user.defaultTenantId` | **Important!** Do not change the default tenant ID unless you have been using a different tenant ID in your previous install/deployment. See [Configure Your DNS Server](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/configure-your-dns-server.html) for tenant ID character limitations.  | `apim` |
+| `user.defaultTenantId` | **Important!** Do not change the default tenant ID unless you have been using a different tenant ID in your previous install/deployment. See [DNS Configuration](https://github.com/CAAPIM/portal-helm-charts/wiki/DNS-Configuration) for tenant ID character limitations. | `apim` |
 
-### Database parameters
+### Database Parameters
 | Key | Description | Default |
 | --- | ----------- | ------- |
 | `user.setupDemoDatabase` | True to use provided MySQL container database, false to edit subsequent database values to external database | `true` |
@@ -148,10 +147,10 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 | `user.databaseUsername` | Database user | `admin` |
 | `user.databasePassword` | Database password | `7layer` |
 
-### SMTP parameters
+### SMTP Parameters
 | Key | Description | Default |
 | --- | ----------- | ------- |
-| `user.setupInternalSMTP` | True to use provided SMTP container, false to use external SMTP (requires subsequent SMTP credentials (smtpHost & smtpPassword) to external smtp | `false` |
+| `user.setupInternalSMTP` | Input `true` to use provided SMTP container, `false` to use external SMTP (requires subsequent SMTP credentials (smtpHost & smtpPassword) to external SMTP. | `false` |
 | `user.smtpHost` | SMTP host | `notinstalled` |
 | `user.smtpPassword` | SMTP password | `notinstalled` |
 | `user.smtpPort` | SMTP port | `notinstalled` |
@@ -161,7 +160,7 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 ### Telemetry
 | Key | Description | Default |
 | --- | ----------- | ------- |
-| `telemetry.telemetry_pla_enabled` | For PLA customers: Set to true to turn on telemetry service as per your agreement, otherwise false. **Tip:** For more information on telemetry, see [Licensing and Telemetry](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/introduction-ca-api-developer-portal/licensing-and-telemetry.html) and [Configure Telemetry](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/install-and-configure-api-portal/configure-telemetry.html). | `false` |
+| `telemetry.telemetry_pla_enabled` | For PLA customers: Set to true to turn on telemetry service as per your agreement, otherwise false. **Tip:** For more information on telemetry, see [Licensing and Telemetry](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/introduction-ca-api-developer-portal/licensing-and-telemetry.html) ![image](https://img.icons8.com/small/1x/external-link.png) and [Configure Telemetry](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/install-portal-on-docker-swarm/install-and-configure-api-portal/configure-telemetry.html) ![image](https://img.icons8.com/small/1x/external-link.png). | `false` |
 | `telemetry.telemetry_usage_type` | The telemetry service behaviour. If left empty, it will be set to "PRODUCTION" by default. | `PRODUCTION` |
 | `telemetry.telemetry_domain_name` | Domain name of telemetry service. If left empty, it will be set to "unspecified" by default. |  |
 | `telemetry.telemetry_site_id` | Site ID of telemetry service. If left empty, it will be set to "unspecified" by default. |  |
@@ -180,7 +179,7 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 | `secrets.pssgSslKeyPass` | PSSG SSL key password. This should be changed if you are using your own key. | `certpass` |
 | `secrets.tpsKeyPass` | TPS key password. This should be changed if you are using your own key. | `certpass` |
 
-### Hard disk size
+### Hard Disk Size
 | Key | Description | Default |
 | --- | ----------- | ------- |
 | `persistence.storage.name` | Persistence storage name | `standard` |
