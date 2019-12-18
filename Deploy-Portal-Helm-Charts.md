@@ -1,11 +1,7 @@
-This topic describes the deployment of the Portal Helm chart and the services exposed.
-
-* [Deployment](#Deployment)
-* [Services Exposed](#Services-Exposed)
+This topic describes the deployment of the Portal Helm chart.
 
 ## Deployment
-> **Note:**
-Reminder: Before deploying the chart, ensure you have:
+> **Reminder:** Before deploying the charts, ensure you have:
 [fulfilled the prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment-Prerequisites),
 [set up your licenses and certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates); and
 [configured your values file](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File).
@@ -25,5 +21,3 @@ To deploy Portal Helm chart:
                 
 3. Add all API Portal routes to your DNS service. If the domain is not public, you will need to add all routes in the `/etc/hosts` file of any systems that need to talk to the API Portal.
 4. Verify that the API Portal can be accessed via `https://<DEFAULT_TENANT_ID>-<NAMESPACE>.<PORTAL_DOMAIN>` (for example, https://apim-portal.example.com).
-
-> **Next Step:** [Create a New Tenant](https://github.com/CAAPIM/portal-helm-charts/wiki/Create-a-New-Tenant)
