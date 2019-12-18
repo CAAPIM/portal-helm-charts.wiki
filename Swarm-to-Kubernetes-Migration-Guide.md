@@ -1,8 +1,9 @@
+## Objectives 
 Follow these steps to migrate your existing Docker Swarm configurations to Kubernetes.
 
 > **Disclaimer:** This procedure was tested to migrate configurations from a Portal 4.3.2 Docker Swarm environment to a Portal 4.4 Kubernetes environment.
 
-## Migration Prerequisites
+## Prerequisites
 In addition to fulfilling all [Portal on Kubernetes Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Prerequisites), you also need to have an existing Docker Swarm environment with:
 * An existing external database
 * An existing 4.3.2 Portal stack running on Docker Swarm
@@ -10,10 +11,10 @@ In addition to fulfilling all [Portal on Kubernetes Prerequisites](https://githu
 * An existing Gateway license
 
 ## Translate portal.conf to values.yaml
-Portal Helm charts use values.yaml, which is comparable to portal.conf in Docker Swarm. Follow [this mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/migration-mapping) to translate your Docker Swarm parameters into values.yaml.
+Portal Helm charts use **values.yaml**, which is comparable to **portal.conf** in Docker Swarm. Follow [this mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/migration-mapping) to translate your Docker Swarm parameters into values.yaml.
 
-## Migration Instructions
-These instructions require you to configure **values.yaml**, add files to `/files`, and migrate your Jarvis analytics data to Druid.
+## Migrate
+These instructions require you to configure **values.yaml** and add files to `/files`.
 1. In **values.yaml**, enable the existing legacy host names and legacy database names that you have been using in Docker Swarm:
 
    ```
@@ -21,11 +22,11 @@ These instructions require you to configure **values.yaml**, add files to `/file
    legacyDatabaseNames: true
    ```
 
-2. Change the domain from the default example.com to your domain:
+2. Change the domain from the default _example.com_ to your domain:
    ```
    user.Domain: <insert domain>
    ```
-3. Set demo database to false and modify the database values based on your previous Docker Swarm database:
+3. Set demo database to **false** and modify the database values based on your previous Docker Swarm database:
    ```
    setupDemoDatabase: false
    databaseType: <Docker Swarm db type>
@@ -44,4 +45,3 @@ These instructions require you to configure **values.yaml**, add files to `/file
       pssgSslKeyPass: <password for pssg-ssl.p12>  
       tpsKeyPass: <password for tps.key>
    ```
-6. Migrate data from your existing internal or external Jarvis configurations to Druid datastore to use the new Analytics functionality. See [Migrate Jarvis Data](http://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/post-installation-tasks/migrate-jarvis-data.html) for more information.
