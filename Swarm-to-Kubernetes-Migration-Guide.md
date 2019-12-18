@@ -10,7 +10,7 @@ In addition to fulfilling all [Portal on Kubernetes Prerequisites](https://githu
 * An existing external Jarvis analytics server
 * An existing Gateway license
 
-## Migrate
+## Migrate Instructions
 These instructions require you to configure **values.yaml** and add files to `/files`.
 1. In **values.yaml**, enable the existing legacy host names and legacy database names that you have been using in Docker Swarm:
 
