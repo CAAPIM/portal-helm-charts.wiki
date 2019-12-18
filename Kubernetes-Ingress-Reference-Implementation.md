@@ -1,4 +1,4 @@
-This section contains information on how to prepare an Ingress controller for the purpose of deploying API Portal on Google Kubernetes Engine (GKE). Skip this step if you already have your Ingress constroller set up from an existing or previous deployment.
+This section contains information on how to prepare an Ingress controller for the purpose of deploying API Portal on Kubernetes. Skip this step if you already have your Ingress controller set up from an existing or previous deployment.
 
 Choose from the following options:
 * Use Nginx controller
