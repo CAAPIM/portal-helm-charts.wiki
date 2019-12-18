@@ -14,7 +14,8 @@ This section lists the prerequisites for installing API Portal in an existing Ku
 * Clone or fork this repository.
 * Have [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/) installed.
 * Have [Helm client](https://helm.sh/docs/install/) (2.14 or higher) installed.
-* Download the **docker-secret.yaml** file from the CA Support Download site and place it in the `portal-helm-charts/templates/` directory. This will provide read credentials to apim-portal.packages.ca.com.
+* Download the **docker-secret.yaml** file from the [CA API Developer Portal
+Solutions & Patches](https://techdocs.broadcom.com/us/product-content/recommended-reading/technical-document-index/ca-api-developer-portal-solutions-and-patches.html) site and place it in the `portal-helm-charts/templates/` directory. This will provide read credentials to apim-portal.packages.ca.com.
 
 ## Infrastructure Requirements
 * External tenant domain Ingress certificates. See [Create and Sign Certificates for Production](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/create-and-sign-certificates-for-production.html) ![image](https://img.icons8.com/small/1x/external-link.png).
