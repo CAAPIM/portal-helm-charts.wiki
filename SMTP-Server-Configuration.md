@@ -107,18 +107,26 @@ To configure SMTP at the tenant level:
 ### Connection Details 
 
 Define the connection details for an SMTP server.
-SMTP Host: Specifies the Host Name of the SMTP Server.
-SMTP Port: Specifies the port of the SMTP server through which the communication happens.
-(Optional) Username: Specify the username if the SMTP server is enabled for authentication. 
-(Optional) Password: Specify password that is associated with the username.
+
+| Options| Description|
+|--|--|
+|SMTP Host| Specifies the Host Name of the SMTP Server.
+|SMTP Port| Specifies the port of the SMTP server through which the communication happens.
+|(Optional) Username| Specify the username if the SMTP server is enabled for authentication. 
+|(Optional) Password| Specify password that is associated with the username.
 
 ### Email Options
 
-Define the emails options: The domain that is associated with the From Address and Bounce Email must be a trusted domain on the SMTP host.
-(Optional) Sender's Name: Specifies the name of the sender.
-Sender's Address: Specifies the from email address.
-Verification Email: Specifies the email to test if the connection is successful.
-(Optional) Bounce Email: Bounced email notifications are sent to the specified email address.
+Define the emails options.
+
+|Options| Description|
+|--|--|
+||The domain that is associated with the From Address and Bounce Email must be a trusted domain on the SMTP host.|
+|(Optional) Sender's Name| Specifies the name of the sender.|
+|Sender's Address| Specifies the from email address.|
+|Verification Email| Specifies the email to test if the connection is successful.|
+|(Optional) Bounce Email| Bounced email notifications are sent to the specified email address.|
+
 Select Save to save the SMTP configuration. The connection to the SMTP server is tested once you save the configuration. 
 If the connection is successful, an external mail server is configured and success message stating "Connection is active" is displayed. Also a test email is sent to your specified verification email address.
 If the connection is unsuccessful, API Portal, allows you to save the configuration but there is no connection to the SMTP server. Also a warning message stating "Connection is inactive" is displayed.
