@@ -1,7 +1,6 @@
-# External Database
-All persistent data for the API Portal is stored in a database. This topic contains information for setting up an external database for your production environment.
+All persistent data for the API Portal is stored in an external database. This topic contains information for setting up an external database for your production environment.
 
-API Portal supports MySQL external databases. To use your corporate MySQL 5.5 or MySQL 5.7 database, update the following `values.yaml` settings with the appropriate values for your external database.
+API Portal supports MySQL external databases. To use your corporate MySQL 5.5 or MySQL 5.7 database, update the following   settings with the appropriate values for your external database.
 
 | Key | Description |
 | --- | ----------- |
