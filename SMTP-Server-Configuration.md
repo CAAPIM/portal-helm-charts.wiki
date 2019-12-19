@@ -12,7 +12,7 @@ The following keys in `values.yaml` correspond to the mail server settings:
 # External SMTP server
 The following examples show how to configure the API Portal to use an external mail server.
 
-Example configuration:
+Example with SSL disabled:
 
 | Key | Value |
 | --- | ----- |
@@ -20,10 +20,10 @@ Example configuration:
 | `user.smtpHost` | `mail.yourmailhost.com` |
 | `user.smtpPassword` | `mailpassword` |
 | `user.smtpPort` | `25` |
-| `user.smtpRequireSSL` | `true` |
+| `user.smtpRequireSSL` | `false` |
 | `user.smtpUsername` | `qa_mail` |
 
-Example with STARTTLS enabled:
+Example with SSL enabled:
 
 | Key | Value |
 | --- | ----- |
