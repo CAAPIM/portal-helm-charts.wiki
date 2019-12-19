@@ -86,11 +86,11 @@ If SMTPS or SMTP TLS is selected:
 |--|--|--|
 |**SSL Authentication Type**|Select **Server Authentication** or **Mutual Authentication**. |Select Server Authentication if you want API Portal to send the client a trusted certificate to authenticate itself. Select Mutual Authentication if you want the client and API Portal to mutually authenticate each other using their corresponding trusted certificates.|
 |**Server Certificate**|Click **Choose File** and upload a trusted certificate in X.509 format that is required for a secure connection with the SMTP server.||
-**Client Certificate**|Click **Create CSR** and fill in the values:||
-||Common Name|Specifies a distinguished name that is associated with your CSR. Recommendation: The Common Name is typically composed of Host + Domain Name.|
-||Alias Name|Specifies a common identifier name that is associated with the CSR. Ensure that you add a unique alias name every time you upload a new certificate.|
-||Organization/ Department/ City/ State/ Country|Specifies the details relevant to your organization.|
-||Key Size|Select the key length (in bits) for the RSA Key pair. The signature algorithm that is used to generate the key pair is SHA256withRSA.|
+|(For Mutual Authentication only) **Client Certificate**|Click **Create CSR** and fill in these values, then hit **Create**:||
+||**Common Name**|Specifies a distinguished name that is associated with your CSR. Recommendation: The Common Name is typically composed of Host + Domain Name.|
+||**Alias Name**|Specifies a common identifier name that is associated with the CSR. Ensure that you add a unique alias name every time you upload a new certificate.|
+||**Organization/Department/City/State/Country**|Specifies the details relevant to your organization.|
+||**Key Size**|Select the key length (in bits) for the RSA Key pair. The signature algorithm that is used to generate the key pair is SHA256withRSA.|
 ||Choose an **Alias Name** from the dropdown and upload a trusted certificate.||
 ---
 **NOTES regarding certificates:**
@@ -128,7 +128,15 @@ Define the emails options. Note that the domain associated with the Sender's Add
 |**Verification Email**| Specifies the email to test if the connection is successful.|
 |(Optional) **Bounce Email**| Bounced email notifications are sent to the specified email address.|
 
-Select Save to save the SMTP configuration. The connection to the SMTP server is tested once you save the configuration. 
-If the connection is successful, an external mail server is configured and success message stating "Connection is active" is displayed. Also a test email is sent to your specified verification email address.
-If the connection is unsuccessful, API Portal, allows you to save the configuration but there is no connection to the SMTP server. Also a warning message stating "Connection is inactive" is displayed.
-Every time an email is sent, the connection to the SMTP server is validated. If the email is received successfully, it means the connection is successful, and accordingly the connection status is displayed in the Email Settings page. Similarly, even if the connection had been up and running, but due to some error, the email was not delivered, the connection is found inactive. This status is updated on the Email Settings page.
+Select **Save** to save your configurations. 
+
+Verify that configuration is successful, as follows:
+* After saving, API Portal tests the connection to the SMTP server. 
+* If the connection is successful:
+  * A success message stating "Connection is active" is displayed. 
+  * A test email is sent to your specified verification email address.
+* If the connection is unsuccessful:
+  * API Portal allows you to save the configuration but there is no connection to the SMTP server. 
+  * A warning message stating "Connection is inactive" is displayed.
+
+**Note:** API Portal's connection to the SMTP server is validated each time an email is sent. If the email is received successfully, it means the connection is successful and accordingly the connection status will display on the Email Settings page. Similarly, even if the connection had been up and running but a delivery error occurred, the connection is now found inactive. This status is updated on the Email Settings page.
