@@ -5,6 +5,9 @@ This section describes how to configure SMTP mail server at Portal level and at 
   * [External SMTP Server](#external-smtp-server)
   * [Internal SMTP Server](#internal-smtp-server)
 * [Configure SMTP at Tenant Level](#configure-smtp-at-tenant-level)
+  * [SMTP Configuration](#smtp-configuration)
+  * [Connection Details](#connection-details)
+  * [Email Options](#email-options)
 
 ## Configure SMTP at Portal Level
 
@@ -65,67 +68,65 @@ Use the **values.yaml** settings below to deploy the internal SMTP server.
 * CRAM-MD5
 * DIGEST-MD5
 
-### SMTP Configuration
 To configure SMTP at the tenant level:
-
 1. Log in as administrator.
-
 2. Select **Settings, Email Settings**.
+3. Configure the following options.
 
-3. Select **Enabled** to configure custom SMTP service. 
-    * Disabled option is used for the default mail server that is configured during deployment.
+### SMTP Configuration
+|Option|Action|Notes|
+|--|--|--|
+|**Custom SMTP Service**|Select **Enabled**.|Disabled option is used for the default mail server that is configured during deployment.|
+|**Protocol**|Select from **SMTP**, **SMTPS**, or **SMTP TLS**.||
 
-4. Select one of the following delivery protocols:
-    * SMTP
-    * SMTPS
-    * SMTP TLS
 
-5. (If you have selected SMTPS or SMTP TLS) Select **SSL Authentication Type**:
-    * **Server Authentication:** Select this option if you want API Portal to send the client a trusted certificate to authenticate itself.
-    * **Mutual Authentication:** Select this option if you want the client and API Portal to mutually authenticate each other using their corresponding trusted certificates.
+If SMTPS or SMTP TLS is selected:
 
-6. (If you have selected SMTPS or SMTP TLS) Under **Server Certificate**, upload a trusted certificate in X.509 format that is required for a secure connection with the SMTP server. Maximum file size is 50 KB.
-    > **Note:** Consider the following points before uploading the trusted certificate:
-    * The maximum file size of the certificate must be 50 KB.
-    * If you have already uploaded a certificate to authenticate your client, then the newly uploaded valid certificate replaces the old one after you select Save. This change cannot be reversed.
-    * Replacing a previously uploaded certificate may disrupt your existing SMTP connection. In such a case, API Portal displays a warning message. Ensure that you check the corresponding CSR, the connection details, and so on, to establish a successful SMTP connection.
-    * If you have already uploaded a client certificate, you cannot delete it. You need upload a new one.
-    * Do not upload an expired certificate.
-    * CSR is not available for download later.
-7. (If Mutual Authentication is selected) Under **Client Certificate**, click **Create CSR** and fill in the values:
-    * Common Name: Specifies a distinguished name that is associated with your CSR. Recommendation: The Common Name is typically composed of Host + Domain Name.
-    * Alias Name: Specifies a common identifier name that is associated with the CSR. Ensure that you add a unique alias name every time you upload a new certificate.
-    * Organization/ Department/ City/ State/ Country: Specifies the details relevant to your organization.
-    * Key Size: Select the key length (in bits) for the RSA Key pair. The signature algorithm that is used to generate the key pair is SHA256withRSA.
-8. (If Mutual Authentication is selected) Under **Client Certificate**, choose from **Alias Name** dropdown and upload a trusted certificate. 
-    > **Notes:** 
-    * Ensure that the format of the certificate and file type is valid. If you upload an invalid certificate, selecting **Save** does not save the file. 
-    * If you have previously configured a connection, API Portal continues to connect to that connection. 
-    * If you do not have a previously successful connection, the connection to the SMTP server shows as inactive.
-    * To delete the saved certificate, select **Clear File**, and then save the changes. This is applicable only for server certificates.
-
+|Option|Action|Notes|
+|--|--|--|
+|**SSL Authentication Type**|Select **Server Authentication** or **Mutual Authentication**. |Select Server Authentication if you want API Portal to send the client a trusted certificate to authenticate itself. Select Mutual Authentication if you want the client and API Portal to mutually authenticate each other using their corresponding trusted certificates.|
+|**Server Certificate**|Click **Choose File** and upload a trusted certificate in X.509 format that is required for a secure connection with the SMTP server.||
+**Client Certificate**|Click **Create CSR** and fill in the values:||
+||Common Name|Specifies a distinguished name that is associated with your CSR. Recommendation: The Common Name is typically composed of Host + Domain Name.|
+||Alias Name|Specifies a common identifier name that is associated with the CSR. Ensure that you add a unique alias name every time you upload a new certificate.|
+||Organization/ Department/ City/ State/ Country|Specifies the details relevant to your organization.|
+||Key Size|Select the key length (in bits) for the RSA Key pair. The signature algorithm that is used to generate the key pair is SHA256withRSA.|
+||Choose an **Alias Name** from the dropdown and upload a trusted certificate.||
+---
+**NOTES regarding certificates:**
+* The maximum file size of the certificate must be 50 KB.
+* Ensure that the format of the certificate and file type is valid. If you upload an invalid certificate, selecting **Save** does not save the file. 
+* If you have already uploaded a certificate to authenticate your client, then the newly uploaded valid certificate replaces the old one after you select **Save**. This change cannot be reversed.
+* Replacing a previously uploaded certificate may disrupt your existing SMTP connection. In such a case, API Portal displays a warning message. Ensure that you check the corresponding CSR, the connection details, and so on, to establish a successful SMTP connection.
+* If you have already uploaded a client certificate, you cannot delete it. You need upload a new one.
+* Do not upload an expired certificate.
+* CSR is not available for download later.
+* If you have previously configured a connection, API Portal continues to connect to that connection. 
+* If you do not have a previously successful connection, the connection to the SMTP server shows as inactive.
+* To delete the saved certificate, select **Clear File**, and then save the changes. This is applicable only for server certificates.
+---
+   
 ### Connection Details 
 
 Define the connection details for an SMTP server.
 
 | Options| Description|
 |--|--|
-|SMTP Host| Specifies the Host Name of the SMTP Server.
-|SMTP Port| Specifies the port of the SMTP server through which the communication happens.
-|(Optional) Username| Specify the username if the SMTP server is enabled for authentication. 
-|(Optional) Password| Specify password that is associated with the username.
+|**SMTP Host**| Specifies the Host Name of the SMTP Server.
+|**SMTP Port**| Specifies the port of the SMTP server through which the communication happens.
+|(Optional) **Username**| Specify the user name if the SMTP server is enabled for authentication. 
+|(Optional) **Password**| Specify password that is associated with the user name.
 
 ### Email Options
 
-Define the emails options.
+Define the emails options. Note that the domain associated with the Sender's Address and Bounce Email must be a trusted domain on the SMTP host.
 
 |Options| Description|
 |--|--|
-||The domain that is associated with the From Address and Bounce Email must be a trusted domain on the SMTP host.|
-|(Optional) Sender's Name| Specifies the name of the sender.|
-|Sender's Address| Specifies the from email address.|
-|Verification Email| Specifies the email to test if the connection is successful.|
-|(Optional) Bounce Email| Bounced email notifications are sent to the specified email address.|
+|(Optional) **Sender's Name**| Specifies the name of the sender.|
+|**Sender's Address**| Specifies the from email address.|
+|**Verification Email**| Specifies the email to test if the connection is successful.|
+|(Optional) **Bounce Email**| Bounced email notifications are sent to the specified email address.|
 
 Select Save to save the SMTP configuration. The connection to the SMTP server is tested once you save the configuration. 
 If the connection is successful, an external mail server is configured and success message stating "Connection is active" is displayed. Also a test email is sent to your specified verification email address.
