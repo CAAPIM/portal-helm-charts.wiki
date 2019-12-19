@@ -14,7 +14,7 @@ In order to successfully install API Portal, we recommend that you follow the se
 
 ## Additional Information
 The following steps are optional depending on your setup:
-* [Migrate Jarvis Data]() ![image](https://img.icons8.com/small/1x/external-link.png): If you would like to import your internal or external Jarvis server data into the new Druid analytics solution, after installing API Portal on Kubernetes.
+* [Migrate Jarvis Data]() ![image](https://img.icons8.com/small/1x/external-link.png): If you would like to import your internal or external Jarvis server data into the new Druid analytics solution after installation.
 
 ## Troubleshooting
 
