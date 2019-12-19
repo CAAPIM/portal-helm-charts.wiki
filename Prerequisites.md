@@ -7,7 +7,7 @@ This section lists the prerequisites for installing API Portal in an existing Ku
 * An Ingress controller readily available.
    > If you have not set up an Ingress controller, see [Kubernetes Ingress Reference Implementation](https://github.com/CAAPIM/portal-helm-charts/wiki/Kubernetes-Ingress-Reference-Implementation).
 * 32GB memory
-* (Optional) Sufficient hard disk size according to your organizational needs - contact CA/Broadcom support for calculator.
+* Sufficient hard disk size according to your organizational needs - contact CA/Broadcom Support for estimates.
 * If firewall is enabled, open these ports on the cluster nodes: 8443, 9443.
 
 ## Client Requirements
