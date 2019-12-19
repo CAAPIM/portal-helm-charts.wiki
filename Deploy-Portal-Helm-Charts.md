@@ -1,4 +1,4 @@
-This topic describes the deployment of the Portal Helm chart.
+This topic describes the deployment of the Portal Helm charts.
 
 > **Reminder:** Before deploying the charts, ensure you have:
 [fulfilled the prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment-Prerequisites),
