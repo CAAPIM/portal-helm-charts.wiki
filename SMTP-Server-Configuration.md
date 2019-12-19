@@ -2,7 +2,7 @@ A mail server is required for sending notification emails from API Portal. A mai
 
 This section describes how to configure SMTP mail server at portal level and at tenant level.
 
-#Configure SMTP at Portal Level
+# Configure SMTP at Portal Level
 
 The following keys in `values.yaml` correspond to the mail server settings:
 * **user.smtpCert**: Location of certificate for connecting to SMTP server over SSL.
@@ -53,4 +53,6 @@ Use the values.yaml settings below to deploy the internal SMTP server.
 | `user.smtpRequireSSL` | `true` |
 | `user.smtpUsername` | `superuser` |
 
-#Configure SMTP at Tenant Level - https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/configure-and-use-external-mail-server.html (section - Configure SMTP at Tenant Level)
+# Configure SMTP at Tenant Level  
+
+https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/configure-and-use-external-mail-server.html (section - Configure SMTP at Tenant Level)
