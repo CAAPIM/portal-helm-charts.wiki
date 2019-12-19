@@ -1,5 +1,11 @@
-# Hostnames
-Different sets of hostnames will need to be registered to a DNS service, pointing to the OpenShift/Kubernetes ingress IP, depending on whether  `user.LegacyHostnames` set to `true` in `values.yaml`. Organizations that have migrated their API Portal from a Docker Swarm based deployment will need to utilize legacy hostnames to ensure continuity of business.
+To access the API Portal, configure the hostname resolution on your corporate DNS server.
+The hostnames must match the values you enter in **values.yaml**. 
+
+> **IMPORTANT!** If you are migrating from a Docker Swarm deployment, utilize legacy hostnames to ensure continuity of business. For details, see [Swarm to Kubernetes Migration Guide](https://github.com/CAAPIM/portal-helm-charts/wiki/Swarm-to-Kubernetes-Migration-Guide).
+
+## Resolvable Hostnames
+
+API Portal requires the following hostnames to be resolvable:
 
 | Endpoint | Hostname | Legacy Hostname |
 | -------- | -------- | --------------- |
@@ -10,8 +16,14 @@ Different sets of hostnames will need to be registered to a DNS service, pointin
 | TSSG sync | `<kubeNamespace>-sync.<domain>` | `sync.<domain>` | 
 | API analytics | `<kubeNamespace>-analytics.<domain>` | `analytics.<domain>` |
 
+## Hostname Restrictions
+The `kubeNamespace` value observes the following restrictions:
+* Lowercase characters and numbers supported
+* Hyphens allowed
+* No other special characters
+
 ## Example
-Based on default values
+Based on the following default values:
 ```
 kubeNamespace: dev-portal
 domain: example.com
