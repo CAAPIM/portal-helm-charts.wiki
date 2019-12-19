@@ -6,7 +6,7 @@ Installation and deployment of API Portal on Kubernetes are available on these p
 
 ## Deployment Topology
 
-![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/assets/docops/apiportal/kube.png)
+![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/assets/docops/apiportal/deploymenttopology.png)
 
 The following components are involved in the deployment:
 * Portal Helm chart templates, which gather the latest Portal image and services.
