@@ -2,6 +2,7 @@
 A mail server is required for sending notification emails from API Portal. A mail server is available in the deployment, but you can use an external, corporate mail server.
 
 The following settings in `values.yaml` correspond to the mail server settings:
+* **user.smtpCert**: Location of certificate for connecting to SMTP server over SSL. If you are not using SMTP over SSL, set this to `notinstalled`
 * **user.smtpHost**: SMTP hostname or IP address. When using a FQDN, ensure this is resolvable by your DNS server. 
 * **user.smtpPort**: SMTP server port. 
 * **user.smtpUsername**: User name to connect to SMTP server.
@@ -12,10 +13,22 @@ Example configuration:
 
 | Key | Value |
 | --- | ----- |
-| `user.smtpHost` | `mail.example.com` |
+| `user.smtpCert` | `notinstalled` |
+| `user.smtpHost` | `mail.yourmailhost.com` |
 | `user.smtpPassword` | `mailpassword` |
-| `user.smtpPort` | `25` |
-| `user.smtpRequireSSL` | `yes` |
+| `user.smtpPort` | `587` |
+| `user.smtpRequireSSL` | `true` |
+| `user.smtpUsername` | `qa_mail` |
+
+Example with STARTTLS enabled:
+
+| Key | Value |
+| --- | ----- |
+| `user.smtpCert` | files/smtp-external.crt |
+| `user.smtpHost` | `mail.yourmailhost.com` |
+| `user.smtpPassword` | `mailpassword` |
+| `user.smtpPort` | `587` |
+| `user.smtpRequireSSL` | `true` |
 | `user.smtpUsername` | `qa_mail` |
 
 # Internal SMTP server
