@@ -1,7 +1,7 @@
 # Introduction
 Welcome to the API Portal Helm Charts Wiki!
 
-This Wiki presents a setup guide to help you and your organization install and set up API Portal on an existing Kubernetes environment. 
+This Wiki presents a setup guide to help you and your organization install and set up API Portal on an existing Kubernetes environment using preconfigured Helm charts and templates. 
 
 You can also find information on how to migrate your existing Swarm deployment, as well as supporting reference information.
 
