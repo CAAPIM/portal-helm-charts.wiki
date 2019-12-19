@@ -14,7 +14,7 @@ In order to successfully install API Portal, we recommend that you follow the se
 
 ## Additional Information
 The following steps are optional depending on your setup:
-* [Migrate Jarvis Data]() ![image](https://img.icons8.com/small/1x/external-link.png): If you would like to import your internal or external Jarvis server data into the new Druid analytics solution after installation.
+* [Migrate Jarvis Data](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/post-installation-tasks/migrate-jarvis-data.html) ![image](https://img.icons8.com/small/1x/external-link.png): If you would like to import your internal or external Jarvis server data into the new Druid analytics solution after installation.
 
 ## Troubleshooting
 
