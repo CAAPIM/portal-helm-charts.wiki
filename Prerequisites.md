@@ -18,9 +18,9 @@ This section lists the prerequisites for installing API Portal in an existing Ku
 Solutions & Patches](https://techdocs.broadcom.com/us/product-content/recommended-reading/technical-document-index/ca-api-developer-portal-solutions-and-patches.html) site and place it in the `portal-helm-charts/templates/` directory. This will provide read credentials to apim-portal.packages.ca.com.
 
 ## Infrastructure Requirements
-* External tenant domain Ingress certificates. See [Create and Sign Certificates for Production](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/create-and-sign-certificates-for-production.html) ![image](https://img.icons8.com/small/1x/external-link.png).
 * DNS servers set up. See [DNS Configuration](https://github.com/CAAPIM/portal-helm-charts/wiki/DNS-Configuration).
 * An external MySQL database. See [Database Configuration](https://github.com/CAAPIM/portal-helm-charts/wiki/Database-Configuration).
+* External tenant domain Ingress certificates. See [Create and Sign Certificates for Production](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/install-configure-and-upgrade/create-and-sign-certificates-for-production.html) ![image](https://img.icons8.com/small/1x/external-link.png).
 * (Optional for offline installation) A private docker registry, if not pulling image from the default APIM bintray.
 
 ## Migration Requirements
