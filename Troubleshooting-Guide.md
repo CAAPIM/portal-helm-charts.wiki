@@ -1,6 +1,6 @@
 Having issues with deployment? Check back on this page soon.
 
-# Application problems
+# Application problems that may be deployment related 
 ## Portal home page does not load
 * Verify that all containers are healthy
   * This can generally be done through the Kubernetes/OpenShift console or via command-line`kubectl/oc get pods`
