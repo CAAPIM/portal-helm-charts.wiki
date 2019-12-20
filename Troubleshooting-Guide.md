@@ -9,7 +9,7 @@ These are observable problems that may result **specifically from deployment con
   * This can generally be done through the Kubernetes/OpenShift console or via command-line`kubectl/oc get pods`
 * If the browser throws a hostname resolution error, then check [DNS or hosts file configurations](https://github.com/CAAPIM/portal-helm-charts/wiki/DNS-Configuration)
 
-## Email does not work
+## Emails are not received
 * If you are attempting to connect via port 25, contact your IT department or cloud vendor support to verify that port 25 is open.
 * Verify connection
   * Ensure that the SMTP server is resolvable from your Kubernetes/OpenShift cluster
