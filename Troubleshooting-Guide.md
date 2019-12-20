@@ -7,7 +7,7 @@ These are observable problems that may result **specifically from deployment con
 ## Portal home page does not load
 * Verify that all containers are healthy
   * This can generally be done through the Kubernetes/OpenShift console or via command-line`kubectl/oc get pods`
-* Verify that [DNS or hosts file configuration](https://github.com/CAAPIM/portal-helm-charts/wiki/DNS-Configuration)
+* If the browser throws a hostname resolution error, then check [DNS or hosts file configurations](https://github.com/CAAPIM/portal-helm-charts/wiki/DNS-Configuration)
 
 ## Email does not work
 * If you are attempting to connect via port 25, contact your IT department or cloud vendor support to verify that port 25 is open.
