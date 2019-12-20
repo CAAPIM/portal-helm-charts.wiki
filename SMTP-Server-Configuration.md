@@ -59,4 +59,4 @@ Use the **values.yaml** settings below to deploy the internal SMTP server.
 | `user.smtpUsername` | `superuser` |
 
 ## Configure SMTP at Tenant Level  
-To configure SMTP server at tenant level, go to [TechDocs wiki](https://techdocs-author.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/set-up-and-maintenance/configure-mail-server-at-tenant-level.html).
+To configure SMTP server at tenant level, go to [TechDocs wiki](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/set-up-and-maintenance/configure-mail-server-at-tenant-level.html).
