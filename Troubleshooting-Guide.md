@@ -1,6 +1,9 @@
 Having issues with deployment? Check back on this page soon.
 
-# Application problems that may be deployment related 
+# Application problems
+
+These are observable problems that may result **specifically from deployment configurations or infrastructure availability**. Feature guides and application workflows can be found at [Broadcom TechDocs](https://techdocs.broadcom.com).
+ 
 ## Portal home page does not load
 * Verify that all containers are healthy
   * This can generally be done through the Kubernetes/OpenShift console or via command-line`kubectl/oc get pods`
