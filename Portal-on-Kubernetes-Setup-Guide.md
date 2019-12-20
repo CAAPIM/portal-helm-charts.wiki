@@ -1,5 +1,5 @@
 ## Objectives
-Follow this setup guide to install API Portal on your existing Kubernetes cluster, followed by setting up a tenant and enrolling a Gateway.
+Follow this setup guide to install API Portal version 4.4 or higher on your existing Kubernetes cluster, followed by setting up a tenant and enrolling a Gateway.
 
 ## Prerequisites
 Go to the [Prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Prerequisites) page for instructions on installing and setting up all platform, client, infrastructure, and migration prerequisites.
