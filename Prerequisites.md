@@ -1,5 +1,17 @@
 This section lists the prerequisites for installing API Portal in an existing Kubernetes cluster using Portal Helm charts.
 
+* [Supported Form Factors](#supported-form-factors)
+* [Platform Requirements](#platform-requirements)
+* [Client Requirements](#client-requirements)
+* [Infrastructure Requirements](#infrastructure-requirements)
+* [Migration Requirements](#migration-requirements)
+
+## Supported Form Factors
+Installation and deployment of API Portal on Kubernetes are available on these platforms:
+* **OpenShift:** Full support for Kubernetes 1.12 and 1.13
+* **GKE:** Tested with best effort support
+* Other Kubernetes flavors: Theoretically supported, as yet untested
+
 ## Platform Requirements
 * A Kubernetes platform readily available, with Tiller (2.8.0 or higher) installed.
    > **Note:** Helm client and Tiller versions need to be compatible.
