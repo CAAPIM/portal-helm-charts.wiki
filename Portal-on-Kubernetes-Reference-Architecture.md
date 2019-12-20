@@ -1,9 +1,3 @@
-## Supported Form Factors
-Installation and deployment of API Portal on Kubernetes are available on these platforms:
-* **OpenShift:** Full support for Kubernetes 1.12 and 1.13
-* **GKE:** Tested with best effort support
-* Other Kubernetes flavors: Theoretically supported, as yet untested
-
 ## Deployment Topology
 
 ![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/assets/docops/apiportal/deploymenttopology.png)
