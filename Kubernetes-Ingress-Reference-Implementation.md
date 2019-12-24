@@ -24,7 +24,7 @@ To prepare Portal Ingress using Nginx controller:
    ```
 
 3. Configure Helm Chart to use Nginx controller:
-   * Go to **templates/ingress.yaml**.
+   * Go to **templates/ingress.yml**.
    * Add the following under annotations:
       ```
       annotations:
