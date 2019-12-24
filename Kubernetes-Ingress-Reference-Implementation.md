@@ -34,7 +34,7 @@ To prepare Portal Ingress using Nginx controller:
 
 ## Use GCE Controller
 To prepare Ingress using default GCE controller:
-1. Enable GKE Ingress and turn off OS3 routes in `k8s-helm-portal/values.yml`:
+1. Enable GKE Ingress and turn off OS3 routes in `portal-helm-charts/values.yaml`:
    ```
    # GKE Ingress
    ingress: 
@@ -45,7 +45,7 @@ To prepare Ingress using default GCE controller:
    route:  
       enabled: false
    ```
-2. Add an additional annotation in the `k8s-helm-portal/templates/dispatcher-service.yml`.
+2. Add an additional annotation in the `portal-helm-charts/templates/dispatcher-service.yml`.
    ```
    annotations:
 	service.alpha.kubernetes.io/app-protocols: '{"portal-https":"HTTPS"}'
