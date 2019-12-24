@@ -11,7 +11,7 @@ To prepare Portal Ingress using Nginx controller:
    ```
    helm install --name nginx-ingress stable/nginx-ingress --set rbac.create=true --set controller.publishService.enabled=true --set controller.extraArgs.enable-ssl-passthrough=true --set tcp.9443="default/dispatcher:9443"
    ```
-2. In **k8s-helm-portal/values.yaml**, enable GKE Ingress and turn off OpenShift routes:
+2. In **portal-helm-charts.yaml**, enable GKE Ingress and turn off OpenShift routes:
    ```
    # GKE Ingress
    ingress:
