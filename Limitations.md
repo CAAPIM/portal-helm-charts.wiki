@@ -1,0 +1,1 @@
+This page lists currently known issues with deploying Portal Helm charts and/or installing API Portal in a Kubernetes environment. 
