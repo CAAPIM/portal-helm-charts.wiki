@@ -156,7 +156,7 @@ The **values.yaml** file contains the default values for the Portal Helm chart. 
 | `user.smtpPort` | SMTP port | `notinstalled` |
 | `user.smtpRequireSSL` | True if SMTP require SSL, otherwise false | `false` |
 | `user.smtpUsername` | SMTP user | `notinstalled` |
-
+| `user.smtpCert` | Location of certificate (in PEM format) for connecting to external SMTP server over SSL. Set to `notinstalled` if using internal SMTP server. | `notinstalled` |
 ### Telemetry
 | Key | Description | Default |
 | --- | ----------- | ------- |
