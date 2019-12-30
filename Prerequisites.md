@@ -19,7 +19,7 @@ Installation and deployment of API Portal on Kubernetes are available on these p
 * An Ingress controller readily available.
    > If you have not set up an Ingress controller, see [Kubernetes Ingress Reference Implementation](https://github.com/CAAPIM/portal-helm-charts/wiki/Kubernetes-Ingress-Reference-Implementation).
 * 32GB memory
-* Sufficient hard disk size according to your organizational needs - contact CA/Broadcom Support for estimates.
+* Sufficient hard disk size according to your organizational needs - [Hardware Optimizer Documentation](https://techdocs.broadcom.com/content/broadcom/techdocs/us/en/ca-enterprise-software/layer7-api-management/api-developer-portal/4-4/monitor/Hardware-Optimizer.html).
 * If firewall is enabled, open these ports on the cluster nodes: 8443, 9443.
 
 ## Client Requirements
