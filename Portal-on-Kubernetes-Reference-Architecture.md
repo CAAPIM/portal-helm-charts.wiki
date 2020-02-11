@@ -1,6 +1,6 @@
 ## Deployment Topology
 
-![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/assets/docops/apiportal/deploymenttopology.png)
+![](https://techdocs.broadcom.com/content/dam/broadcom/techdocs/us/en/assets/docops/apiportal/portal-kubernetes-deployment-v5-pb.png)
 
 The following components are involved in the deployment:
 * Portal Helm chart templates, which gather the latest Portal image and services.
