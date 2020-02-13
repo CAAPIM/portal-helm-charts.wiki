@@ -22,4 +22,4 @@ Example configuration:
 | `user.databaseUsername` | `portal` |
 | `user.databasePassword` | `password` |
 
-> Note: The demo database part of the portal-helm-charts repository is not volume backed and is best used for quickly testing changes. The "official" MySQL Helm chart provides more configrability and persistence: https://github.com/helm/charts/tree/master/stable/mysql
+> Note: The demo database part of the portal-helm-charts repository is best used only for quickly testing changes. For further reading, see [Container Databases](https://github.com/CAAPIM/portal-helm-charts/wiki/Container-Databases).
