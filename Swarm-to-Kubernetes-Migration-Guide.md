@@ -9,6 +9,7 @@ In addition to fulfilling all [Portal on Kubernetes Prerequisites](https://githu
 * An existing 4.3.2 Portal stack running on Docker Swarm
 * An existing external Jarvis analytics server
 * An existing Gateway license
+* This migration assume you're keeping the original domain from docker swarm deployment (your Kubernetes environment can honour the same hostnames in routes / DNS)
 
 ## Migrate Instructions
 These instructions require you to configure **values.yaml** and add files to `/files`.
@@ -43,3 +44,10 @@ These instructions require you to configure **values.yaml** and add files to `/f
       tpsKeyPass: <password for tps.key>
    ```
 6. Convert the rest of your Docker Swarm parameters into **values.yaml** using [this mapping](https://github.com/CAAPIM/portal-helm-charts/wiki/migration-mapping) as reference.
+
+7. Since 4.5, the PAPI URL's port has changed from 9443 to 443. If upgrading from 4.4 or below to 4.5+, this will be a breaking change to all PAPI endpoints. Also these PAPI URL values in the database need to be manually updated accordingly.
+DATABASE: portal, TABLE / COLUMN:
+* API / AUTHENTICATION_PARAMETERS
+  * Update "TokenEndpoint":"https://<papi_domain>:9443/auth/oauth/v2/token" to "TokenEndpoint":"https://<papi_domain>:443/auth/oauth/v2/token" for **every TENANT_ID**
+* TENANT_INFO / API_EXPLORER_WHITELIST_ALLOWED_HOST
+  * Update "https://<papi_domain>:9443" to "https://<papi_domain>:443" for **every TENANT_ID**
