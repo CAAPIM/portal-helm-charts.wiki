@@ -1,7 +1,7 @@
 This topic describes the deployment of the Portal Helm charts.
 
 > **Reminder:** Before deploying the charts, ensure you have:
-[fulfilled the prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Deployment-Prerequisites),
+[fulfilled the prerequisites](https://github.com/CAAPIM/portal-helm-charts/wiki/Prerequisites),
 [set up your licenses and certificates](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-License-and-Certificates); and
 [configured your values file](https://github.com/CAAPIM/portal-helm-charts/wiki/Configure-Values-File).
 
