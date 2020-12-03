@@ -26,7 +26,7 @@ Installation and deployment of API Portal on Kubernetes are available on these p
 * Clone or fork this repository.
 * By default, the repository points to the latest Portal version. If you are installing an earlier version of Portal, download the specific release package from [Releases](https://github.com/CAAPIM/portal-helm-charts/releases).
 * Have [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/) installed.
-* Have [Helm client](https://helm.sh/docs/install/) (2.14 or higher) installed.
+* Have [Helm client](https://helm.sh/docs/install/) (2.14 or higher) installed. NOT compatible with helm v3.
 * Download the **docker-secret.yaml** file from the [CA API Developer Portal
 Solutions & Patches](https://techdocs.broadcom.com/us/product-content/recommended-reading/technical-document-index/ca-api-developer-portal-solutions-and-patches.html) site and place it in the `portal-helm-charts/templates/` directory. This will provide read credentials to apim-portal.packages.ca.com.
 
